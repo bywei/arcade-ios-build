@@ -1,0 +1,10 @@
+{
+  "status": "success",
+  "run_number": "32",
+  "sha": "d22dc8dea5064fad3597ef1a243bef431bc168cb",
+  "run_url": "https://github.com/bywei/arcade-ios-build/actions/runs/51911228116",
+  "ipa_bytes": 35403158,
+  "ipa_sha256": "4cded87b1f766ee1aebefef7add2d0fd1c503d0bd173cd8f527e7af764f7dd5f",
+  "app_kb": 120328,
+  "finished_at": "2026-12-26T07:11:18Z"
+}

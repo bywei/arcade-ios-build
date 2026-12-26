@@ -1,0 +1,16 @@
+libfbneo.a
+libfceumm.a
+libhandy.a
+libmednafen_ngp.a
+libmednafen_pce_fast.a
+libmednafen_vb.a
+libmednafen_wswan.a
+libmgba.a
+libpcsx_rearmed.a
+libpicodrive.a
+libppsspp_libretro.a
+libprosystem.a
+libsnes9x2005.a
+libsnes9x2005multitap.a
+libsnes9x2005plus.a
+libstella2023.a

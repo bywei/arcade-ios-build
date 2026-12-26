@@ -1,0 +1,1297 @@
+=== 环境 ===
+workspace=/Users/runner/work/arcade-ios-build/arcade-ios-build
+xcode=/Applications/Xcode_26.3.0.app
+Xcode 26.3
+Build version 17C529
+ProductName:		macOS
+ProductVersion:		15.8.3
+BuildVersion:		24H241
+x86_64
+=== 依赖 ===
+::warning::You are using macOS on Intel x86_64.%0AWe do not provide support for this platform (as-of September 2026, announced August 2025).%0A%0AApple have dropped Intel x86_64 support in macOS Golden Gate (27).%0AGitHub Actions are dropping macOS Intel x86_64 runners in 2027.%0AHomebrew is a non-profit project run entirely by volunteers, not employees.%0AIf the biggest companies in the world cannot support macOS Intel x86_64%0Aany longer, sadly neither can we.%0A%0AHomebrew no longer builds bottles for this configuration.%0AConsider MacPorts, which provides binary packages for this macOS version:%0A  https://www.macports.org
+
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/a96624b97ecc9b9e113c3ffcfe053fcfcc556fea/Formula/x/xcodegen.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/5ded3f0cbdc4187d9579ef31a04f4bcda8c6cc2c9499f6e4019ba96a6b91cf97--xcodegen.rb
+[32m==>[0m [1mFetching downloads for: [32mxcodegen[39m[0m
+✔︎ API Source xcodegen.rb
+✔︎ Formula xcodegen (2.49.1)
+[34m==>[0m [1mswift package resolve --disable-sandbox[0m
+[34m==>[0m [1mswift build --disable-sandbox --configuration release --jobs 4[0m
+🍺  /usr/local/Cellar/xcodegen/2.49.1: 38 files, 10.1MB, built in 7 minutes
+
+This is a Tier 3 configuration:
+  [4mhttps://docs.brew.sh/Support-Tiers#tier-3[24m
+Please do not file Homebrew issues for problems specific to Tier 3.
+Ask the community on Homebrew Discussions:
+  [4mhttps://github.com/orgs/Homebrew/discussions[24m
+Version: 2.49.1
+=== 准备共享资源 ===
+写入 /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Cores/CORES.lock.json（16 个核心）
+共享资源：263 个文件，13.4 MB
+核心清单：16 个目标，已就绪 16 个静态库
+Swift 文件：50
+资源准备完成：/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/builds/ios/3.2.4/2026-12-26_070831/report.json
+=== 生成 Xcode 工程 ===
+⚙️  Generating plists...
+⚙️  Generating project...
+⚙️  Writing project...
+Created project at /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Arcade.xcodeproj
+=== 编译 ===
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild -project Arcade.xcodeproj -scheme Arcade -configuration Release -sdk iphoneos -destination generic/platform=iOS -derivedDataPath /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= build
+
+Build settings from command line:
+    CODE_SIGN_IDENTITY = 
+    CODE_SIGNING_ALLOWED = NO
+    CODE_SIGNING_REQUIRED = NO
+    SDKROOT = iphoneos26.2
+
+note: Using codesigning identity override: 
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'Arcade' in project 'Arcade' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch arm64 -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk -x objective-c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch arm64 -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 0da747a3043e7b138102df1970d90941
+Build description path: /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/XCBuildData/0da747a3043e7b138102df1970d90941.xcbuilddata
+ClangStatCache /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/SDKStatCaches.noindex/iphoneos26.2-23C57-2dd23b4ebda140f7210d155ff1243552.sdkstatcache
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Arcade.xcodeproj
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk -o /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/SDKStatCaches.noindex/iphoneos26.2-23C57-2dd23b4ebda140f7210d155ff1243552.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Arcade.xcodeproj
+    builtin-create-build-directory /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products
+
+CreateBuildDirectory /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Arcade.xcodeproj
+    builtin-create-build-directory /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex
+
+WriteAuxiliaryFile /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade-2c0d80e2e7f6a6bf376e90b72db59846-VFS-iphoneos/all-product-headers.yaml
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Arcade.xcodeproj
+    write-file /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade-2c0d80e2e7f6a6bf376e90b72db59846-VFS-iphoneos/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Arcade.xcodeproj
+    builtin-create-build-directory /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos
+
+CreateBuildDirectory /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Arcade.xcodeproj
+    builtin-create-build-directory /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Arcade.xcodeproj
+    builtin-create-build-directory /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Arcade.xcodeproj
+    builtin-create-build-directory /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Script-FBAE7C34D15D58DBA3526C96.sh (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    write-file /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Script-FBAE7C34D15D58DBA3526C96.sh
+
+WriteAuxiliaryFile /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    write-file /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+-target arm64-apple-ios17.0 '-std=gnu17' -fobjc-arc -fobjc-weak -fmodules -gmodules '-fmodules-cache-path=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex' -fpascal-strings -Os -fno-common '-DNS_BLOCK_ASSERTIONS=1' '-DOBJC_OLD_DISPATCH_PROTOTYPES=0' -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk -g '-fvisibility=hidden' -iquote /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-generated-files.hmap -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-own-target-headers.hmap -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-all-target-headers.hmap -iquote /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-project-headers.hmap -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/include -I/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Cores/srtp/include -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/DerivedSources-normal/arm64 -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/DerivedSources/arm64 -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/DerivedSources -F/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade_const_extract_protocols.json (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    write-file /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.SwiftFileList (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    write-file /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.SwiftConstValuesFileList (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    write-file /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.LinkFileList (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    write-file /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade-OutputFileMap.json (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    write-file /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade.hmap (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    write-file /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade.hmap
+
+WriteAuxiliaryFile /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade.DependencyStaticMetadataFileList (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    write-file /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade.DependencyMetadataFileList (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    write-file /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-project-headers.hmap (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    write-file /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-own-target-headers.hmap (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    write-file /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-generated-files.hmap (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    write-file /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-all-non-framework-target-headers.hmap (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    write-file /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-all-target-headers.hmap (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    write-file /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-all-target-headers.hmap
+
+MkDir /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    /bin/mkdir -p /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app
+
+PhaseScriptExecution 检查共享资源 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Script-FBAE7C34D15D58DBA3526C96.sh (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    export ACTION\=build
+    export AD_HOC_CODE_SIGNING_ALLOWED\=NO
+    export AGGREGATE_TRACKED_DOMAINS\=YES
+    export ALLOW_BUILD_REQUEST_OVERRIDES\=NO
+    export ALLOW_TARGET_PLATFORM_SPECIALIZATION\=NO
+    export ALTERNATE_GROUP\=staff
+    export ALTERNATE_MODE\=u+w,go-w,a+rX
+    export ALTERNATE_OWNER\=runner
+    export ALTERNATIVE_DISTRIBUTION_WEB\=NO
+    export ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES\=NO
+    export ALWAYS_SEARCH_USER_PATHS\=NO
+    export ALWAYS_USE_SEPARATE_HEADERMAPS\=NO
+    export ANDROID_DEPLOYMENT_TARGET\=21.0
+    export APPLICATION_EXTENSION_API_ONLY\=NO
+    export APPLY_RULES_IN_COPY_FILES\=NO
+    export APPLY_RULES_IN_COPY_HEADERS\=NO
+    export APP_SHORTCUTS_ENABLE_FLEXIBLE_MATCHING\=YES
+    export ARCHS\=arm64
+    export ARCHS_STANDARD\=arm64
+    export ARCHS_STANDARD_32_64_BIT\=armv7\ arm64
+    export ARCHS_STANDARD_32_BIT\=armv7
+    export ARCHS_STANDARD_64_BIT\=arm64
+    export ARCHS_STANDARD_INCLUDING_64_BIT\=arm64
+    export ARCHS_UNIVERSAL_IPHONE_OS\=armv7\ arm64
+    export ASSETCATALOG_COMPILER_APPICON_NAME\=AppIcon
+    export ASSETCATALOG_COMPILER_GENERATE_ASSET_SYMBOLS\=NO
+    export AUTOMATICALLY_MERGE_DEPENDENCIES\=NO
+    export AUTOMATION_APPLE_EVENTS\=NO
+    export AVAILABLE_PLATFORMS\=android\ appletvos\ appletvsimulator\ driverkit\ iphoneos\ iphonesimulator\ macosx\ qnx\ watchos\ watchsimulator\ webassembly\ xros\ xrsimulator
+    export BUILD_ACTIVE_RESOURCES_ONLY\=NO
+    export BUILD_COMPONENTS\=headers\ build
+    export BUILD_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products
+    export BUILD_LIBRARY_FOR_DISTRIBUTION\=NO
+    export BUILD_ROOT\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products
+    export BUILD_STYLE\=
+    export BUILD_VARIANTS\=normal
+    export BUILT_PRODUCTS_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos
+    export BUNDLE_CONTENTS_FOLDER_PATH_deep\=Contents/
+    export BUNDLE_EXECUTABLE_FOLDER_NAME_deep\=MacOS
+    export BUNDLE_EXTENSIONS_FOLDER_PATH\=Extensions
+    export BUNDLE_FORMAT\=shallow
+    export BUNDLE_FRAMEWORKS_FOLDER_PATH\=Frameworks
+    export BUNDLE_PLUGINS_FOLDER_PATH\=PlugIns
+    export BUNDLE_PRIVATE_HEADERS_FOLDER_PATH\=PrivateHeaders
+    export BUNDLE_PUBLIC_HEADERS_FOLDER_PATH\=Headers
+    export CACHE_ROOT\=/var/folders/kl/lhh6k5f533nfshpqxfwsbm7r0000gn/C/com.apple.DeveloperTools/26.3-17C529/Xcode
+    export CCHROOT\=/var/folders/kl/lhh6k5f533nfshpqxfwsbm7r0000gn/C/com.apple.DeveloperTools/26.3-17C529/Xcode
+    export CHMOD\=/bin/chmod
+    export CHOWN\=/usr/sbin/chown
+    export CLANG_ANALYZER_NONNULL\=YES
+    export CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION\=YES_AGGRESSIVE
+    export CLANG_CACHE_FINE_GRAINED_OUTPUTS\=YES
+    export CLANG_CXX_LANGUAGE_STANDARD\=c++17
+    export CLANG_CXX_LIBRARY\=libc++
+    export CLANG_ENABLE_EXPLICIT_MODULES\=YES
+    export CLANG_ENABLE_MODULES\=YES
+    export CLANG_ENABLE_OBJC_ARC\=YES
+    export CLANG_ENABLE_OBJC_WEAK\=YES
+    export CLANG_MODULES_BUILD_SESSION_FILE\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Session.modulevalidation
+    export CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING\=YES
+    export CLANG_WARN_BOOL_CONVERSION\=YES
+    export CLANG_WARN_COMMA\=YES
+    export CLANG_WARN_CONSTANT_CONVERSION\=YES
+    export CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS\=YES
+    export CLANG_WARN_DIRECT_OBJC_ISA_USAGE\=YES_ERROR
+    export CLANG_WARN_DOCUMENTATION_COMMENTS\=YES
+    export CLANG_WARN_EMPTY_BODY\=YES
+    export CLANG_WARN_ENUM_CONVERSION\=YES
+    export CLANG_WARN_INFINITE_RECURSION\=YES
+    export CLANG_WARN_INT_CONVERSION\=YES
+    export CLANG_WARN_NON_LITERAL_NULL_CONVERSION\=YES
+    export CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF\=YES
+    export CLANG_WARN_OBJC_LITERAL_CONVERSION\=YES
+    export CLANG_WARN_OBJC_ROOT_CLASS\=YES_ERROR
+    export CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER\=YES
+    export CLANG_WARN_RANGE_LOOP_ANALYSIS\=YES
+    export CLANG_WARN_STRICT_PROTOTYPES\=YES
+    export CLANG_WARN_SUSPICIOUS_MOVE\=YES
+    export CLANG_WARN_UNGUARDED_AVAILABILITY\=YES_AGGRESSIVE
+    export CLANG_WARN_UNREACHABLE_CODE\=YES
+    export CLANG_WARN__DUPLICATE_METHOD_MATCH\=YES
+    export CLASS_FILE_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/JavaClasses
+    export CLEAN_PRECOMPS\=YES
+    export CLONE_HEADERS\=NO
+    export CODESIGNING_FOLDER_PATH\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app
+    export CODE_SIGNING_ALLOWED\=NO
+    export CODE_SIGNING_REQUIRED\=NO
+    export CODE_SIGN_CONTEXT_CLASS\=XCiPhoneOSCodeSignContext
+    export CODE_SIGN_INJECT_BASE_ENTITLEMENTS\=YES
+    export CODE_SIGN_STYLE\=Automatic
+    export COLOR_DIAGNOSTICS\=NO
+    export COMBINE_HIDPI_IMAGES\=NO
+    export COMPILATION_CACHE_CAS_PATH\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/CompilationCache.noindex
+    export COMPILATION_CACHE_KEEP_CAS_DIRECTORY\=YES
+    export COMPILER_INDEX_STORE_ENABLE\=Default
+    export COMPOSITE_SDK_DIRS\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/CompositeSDKs
+    export COMPRESS_PNG_FILES\=YES
+    export CONFIGURATION\=Release
+    export CONFIGURATION_BUILD_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos
+    export CONFIGURATION_TEMP_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos
+    export CONTENTS_FOLDER_PATH\=Arcade.app
+    export CONTENTS_FOLDER_PATH_SHALLOW_BUNDLE_NO\=Arcade.app/Contents
+    export CONTENTS_FOLDER_PATH_SHALLOW_BUNDLE_YES\=Arcade.app
+    export COPYING_PRESERVES_HFS_DATA\=NO
+    export COPY_HEADERS_RUN_UNIFDEF\=NO
+    export COPY_PHASE_STRIP\=NO
+    export CORRESPONDING_SIMULATOR_PLATFORM_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform
+    export CORRESPONDING_SIMULATOR_PLATFORM_NAME\=iphonesimulator
+    export CORRESPONDING_SIMULATOR_SDK_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk
+    export CORRESPONDING_SIMULATOR_SDK_NAME\=iphonesimulator26.2
+    export CP\=/bin/cp
+    export CREATE_INFOPLIST_SECTION_IN_BINARY\=NO
+    export CURRENT_ARCH\=undefined_arch
+    export CURRENT_PROJECT_VERSION\=1
+    export CURRENT_VARIANT\=normal
+    export DEAD_CODE_STRIPPING\=YES
+    export DEBUGGING_SYMBOLS\=YES
+    export DEBUG_INFORMATION_FORMAT\=dwarf-with-dsym
+    export DEBUG_INFORMATION_VERSION\=compiler-default
+    export DEFAULT_COMPILER\=com.apple.compilers.llvm.clang.1_0
+    export DEFAULT_DEXT_INSTALL_PATH\=/System/Library/DriverExtensions
+    export DEFAULT_KEXT_INSTALL_PATH\=/System/Library/Extensions
+    export DEFINES_MODULE\=NO
+    export DEPLOYMENT_LOCATION\=NO
+    export DEPLOYMENT_POSTPROCESSING\=NO
+    export DEPLOYMENT_TARGET_SETTING_NAME\=IPHONEOS_DEPLOYMENT_TARGET
+    export DEPLOYMENT_TARGET_SUGGESTED_VALUES\=12.0\ 12.1\ 12.2\ 12.3\ 12.4\ 13.0\ 13.1\ 13.2\ 13.3\ 13.4\ 13.5\ 13.6\ 14.0\ 14.1\ 14.2\ 14.3\ 14.4\ 14.5\ 14.6\ 14.7\ 15.0\ 15.1\ 15.2\ 15.3\ 15.4\ 15.5\ 15.6\ 16.0\ 16.1\ 16.2\ 16.3\ 16.4\ 16.5\ 16.6\ 17.0\ 17.1\ 17.2\ 17.3\ 17.4\ 17.5\ 17.6\ 18.0\ 18.1\ 18.2\ 18.3\ 18.4\ 18.5\ 18.6\ 26.0\ 26.1\ 26.2
+    export DERIVED_FILES_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/DerivedSources
+    export DERIVED_FILE_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/DerivedSources
+    export DERIVED_SOURCES_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/DerivedSources
+    export DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER\=NO
+    export DEVELOPER_APPLICATIONS_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Applications
+    export DEVELOPER_BIN_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/usr/bin
+    export DEVELOPER_DIR\=/Applications/Xcode_26.3.app/Contents/Developer
+    export DEVELOPER_FRAMEWORKS_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Library/Frameworks
+    export DEVELOPER_FRAMEWORKS_DIR_QUOTED\=/Applications/Xcode_26.3.app/Contents/Developer/Library/Frameworks
+    export DEVELOPER_LIBRARY_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Library
+    export DEVELOPER_SDK_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs
+    export DEVELOPER_TOOLS_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Tools
+    export DEVELOPER_USR_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/usr
+    export DEVELOPMENT_LANGUAGE\=en
+    export DIAGNOSE_MISSING_TARGET_DEPENDENCIES\=YES
+    export DIFF\=/usr/bin/diff
+    export DOCUMENTATION_FOLDER_PATH\=Arcade.app/en.lproj/Documentation
+    export DONT_GENERATE_INFOPLIST_FILE\=NO
+    export DSTROOT\=/tmp/Arcade.dst
+    export DT_TOOLCHAIN_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain
+    export DWARF_DSYM_FILE_NAME\=Arcade.app.dSYM
+    export DWARF_DSYM_FILE_SHOULD_ACCOMPANY_PRODUCT\=NO
+    export DWARF_DSYM_FOLDER_PATH\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos
+    export DYNAMIC_LIBRARY_EXTENSION\=dylib
+    export EAGER_COMPILATION_ALLOW_SCRIPTS\=NO
+    export EAGER_LINKING\=NO
+    export EFFECTIVE_PLATFORM_NAME\=-iphoneos
+    export EMBEDDED_CONTENT_CONTAINS_SWIFT\=NO
+    export EMBEDDED_PROFILE_NAME\=embedded.mobileprovision
+    export EMBED_ASSET_PACKS_IN_PRODUCT_BUNDLE\=NO
+    export ENABLE_APP_SANDBOX\=NO
+    export ENABLE_BITCODE\=NO
+    export ENABLE_CODE_COVERAGE\=YES
+    export ENABLE_CPLUSPLUS_BOUNDS_SAFE_BUFFERS\=NO
+    export ENABLE_C_BOUNDS_SAFETY\=NO
+    export ENABLE_DEBUG_DYLIB\=NO
+    export ENABLE_DEFAULT_HEADER_SEARCH_PATHS\=YES
+    export ENABLE_DEFAULT_SEARCH_PATHS\=YES
+    export ENABLE_ENHANCED_SECURITY\=NO
+    export ENABLE_HARDENED_RUNTIME\=NO
+    export ENABLE_HEADER_DEPENDENCIES\=YES
+    export ENABLE_INCOMING_NETWORK_CONNECTIONS\=NO
+    export ENABLE_NS_ASSERTIONS\=NO
+    export ENABLE_ON_DEMAND_RESOURCES\=YES
+    export ENABLE_OUTGOING_NETWORK_CONNECTIONS\=NO
+    export ENABLE_POINTER_AUTHENTICATION\=NO
+    export ENABLE_PREVIEWS\=NO
+    export ENABLE_RESOURCE_ACCESS_AUDIO_INPUT\=NO
+    export ENABLE_RESOURCE_ACCESS_BLUETOOTH\=NO
+    export ENABLE_RESOURCE_ACCESS_CALENDARS\=NO
+    export ENABLE_RESOURCE_ACCESS_CAMERA\=NO
+    export ENABLE_RESOURCE_ACCESS_CONTACTS\=NO
+    export ENABLE_RESOURCE_ACCESS_LOCATION\=NO
+    export ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY\=NO
+    export ENABLE_RESOURCE_ACCESS_PRINTING\=NO
+    export ENABLE_RESOURCE_ACCESS_USB\=NO
+    export ENABLE_SDK_IMPORTS\=NO
+    export ENABLE_SECURITY_COMPILER_WARNINGS\=NO
+    export ENABLE_STRICT_OBJC_MSGSEND\=YES
+    export ENABLE_TESTABILITY\=NO
+    export ENABLE_TESTING_SEARCH_PATHS\=NO
+    export ENABLE_USER_SCRIPT_SANDBOXING\=NO
+    export ENABLE_XOJIT_PREVIEWS\=NO
+    export ENFORCE_VALID_ARCHS\=YES
+    export ENTITLEMENTS_ALLOWED\=YES
+    export ENTITLEMENTS_DESTINATION\=Signature
+    export ENTITLEMENTS_REQUIRED\=NO
+    export EXCLUDED_INSTALLSRC_SUBDIRECTORY_PATTERNS\=.DS_Store\ .svn\ .git\ .hg\ CVS
+    export EXCLUDED_RECURSIVE_SEARCH_PATH_SUBDIRECTORIES\=\*.nib\ \*.lproj\ \*.framework\ \*.gch\ \*.xcode\*\ \*.xcassets\ \*.icon\ \(\*\)\ .DS_Store\ CVS\ .svn\ .git\ .hg\ \*.pbproj\ \*.pbxproj
+    export EXECUTABLES_FOLDER_PATH\=Arcade.app/Executables
+    export EXECUTABLE_FOLDER_PATH\=Arcade.app
+    export EXECUTABLE_FOLDER_PATH_SHALLOW_BUNDLE_NO\=Arcade.app/MacOS
+    export EXECUTABLE_FOLDER_PATH_SHALLOW_BUNDLE_YES\=Arcade.app
+    export EXECUTABLE_NAME\=Arcade
+    export EXECUTABLE_PATH\=Arcade.app/Arcade
+    export EXTENSIONS_FOLDER_PATH\=Arcade.app/Extensions
+    export FILE_LIST\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects/LinkFileList
+    export FIXED_FILES_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/FixedFiles
+    export FRAMEWORKS_FOLDER_PATH\=Arcade.app/Frameworks
+    export FRAMEWORK_FLAG_PREFIX\=-framework
+    export FRAMEWORK_SEARCH_PATHS\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos\ 
+    export FRAMEWORK_VERSION\=A
+    export FULL_PRODUCT_NAME\=Arcade.app
+    export FUSE_BUILD_PHASES\=YES
+    export FUSE_BUILD_SCRIPT_PHASES\=NO
+    export GCC3_VERSION\=3.3
+    export GCC_C_LANGUAGE_STANDARD\=gnu17
+    export GCC_DYNAMIC_NO_PIC\=NO
+    export GCC_INLINES_ARE_PRIVATE_EXTERN\=YES
+    export GCC_NO_COMMON_BLOCKS\=YES
+    export GCC_PFE_FILE_C_DIALECTS\=c\ objective-c\ c++\ objective-c++
+    export GCC_SYMBOLS_PRIVATE_EXTERN\=YES
+    export GCC_THUMB_SUPPORT\=YES
+    export GCC_TREAT_WARNINGS_AS_ERRORS\=NO
+    export GCC_VERSION\=com.apple.compilers.llvm.clang.1_0
+    export GCC_VERSION_IDENTIFIER\=com_apple_compilers_llvm_clang_1_0
+    export GCC_WARN_64_TO_32_BIT_CONVERSION\=YES
+    export GCC_WARN_ABOUT_RETURN_TYPE\=YES_ERROR
+    export GCC_WARN_UNDECLARED_SELECTOR\=YES
+    export GCC_WARN_UNINITIALIZED_AUTOS\=YES_AGGRESSIVE
+    export GCC_WARN_UNUSED_FUNCTION\=YES
+    export GCC_WARN_UNUSED_VARIABLE\=YES
+    export GENERATED_MODULEMAP_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/GeneratedModuleMaps-iphoneos
+    export GENERATE_INFOPLIST_FILE\=NO
+    export GENERATE_INTERMEDIATE_TEXT_BASED_STUBS\=YES
+    export GENERATE_PKGINFO_FILE\=YES
+    export GENERATE_PRELINK_OBJECT_FILE\=NO
+    export GENERATE_PROFILING_CODE\=NO
+    export GENERATE_TEXT_BASED_STUBS\=NO
+    export GID\=20
+    export GROUP\=staff
+    export HEADERMAP_INCLUDES_FLAT_ENTRIES_FOR_TARGET_BEING_BUILT\=YES
+    export HEADERMAP_INCLUDES_FRAMEWORK_ENTRIES_FOR_ALL_PRODUCT_TYPES\=YES
+    export HEADERMAP_INCLUDES_FRAMEWORK_ENTRIES_FOR_TARGETS_NOT_BEING_BUILT\=YES
+    export HEADERMAP_INCLUDES_NONPUBLIC_NONPRIVATE_HEADERS\=YES
+    export HEADERMAP_INCLUDES_PROJECT_HEADERS\=YES
+    export HEADERMAP_USES_FRAMEWORK_PREFIX_ENTRIES\=YES
+    export HEADERMAP_USES_VFS\=NO
+    export HEADER_SEARCH_PATHS\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/include\ \ /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Cores/srtp/include
+    export HOME\=/Users/runner
+    export HOST_ARCH\=x86_64
+    export HOST_PLATFORM\=macosx
+    export ICONV\=/usr/bin/iconv
+    export IMPLICIT_DEPENDENCY_DOMAIN\=default
+    export INFOPLIST_ENABLE_CFBUNDLEICONS_MERGE\=YES
+    export INFOPLIST_EXPAND_BUILD_SETTINGS\=YES
+    export INFOPLIST_FILE\=Resources/Info.plist
+    export INFOPLIST_OUTPUT_FORMAT\=binary
+    export INFOPLIST_PATH\=Arcade.app/Info.plist
+    export INFOPLIST_PREPROCESS\=NO
+    export INFOSTRINGS_PATH\=Arcade.app/en.lproj/InfoPlist.strings
+    export INLINE_PRIVATE_FRAMEWORKS\=NO
+    export INSTALLAPI_IGNORE_SKIP_INSTALL\=YES
+    export INSTALLHDRS_COPY_PHASE\=NO
+    export INSTALLHDRS_SCRIPT_PHASE\=NO
+    export INSTALL_DIR\=/tmp/Arcade.dst/Applications
+    export INSTALL_GROUP\=staff
+    export INSTALL_MODE_FLAG\=u+w,go-w,a+rX
+    export INSTALL_OWNER\=runner
+    export INSTALL_PATH\=/Applications
+    export INSTALL_ROOT\=/tmp/Arcade.dst
+    export IPHONEOS_DEPLOYMENT_TARGET\=17.0
+    export IS_UNOPTIMIZED_BUILD\=NO
+    export JAVAC_DEFAULT_FLAGS\=-J-Xms64m\ -J-XX:NewSize\=4M\ -J-Dfile.encoding\=UTF8
+    export JAVA_APP_STUB\=/System/Library/Frameworks/JavaVM.framework/Resources/MacOS/JavaApplicationStub
+    export JAVA_ARCHIVE_CLASSES\=YES
+    export JAVA_ARCHIVE_TYPE\=JAR
+    export JAVA_COMPILER\=/usr/bin/javac
+    export JAVA_FOLDER_PATH\=Arcade.app/Java
+    export JAVA_FRAMEWORK_RESOURCES_DIRS\=Resources
+    export JAVA_JAR_FLAGS\=cv
+    export JAVA_SOURCE_SUBDIR\=.
+    export JAVA_USE_DEPENDENCIES\=YES
+    export JAVA_ZIP_FLAGS\=-urg
+    export JIKES_DEFAULT_FLAGS\=+E\ +OLDCSO
+    export KASAN_CFLAGS_CLASSIC\=-DKASAN\=1\ -DKASAN_CLASSIC\=1\ -fsanitize\=address\ -mllvm\ -asan-globals-live-support\ -mllvm\ -asan-force-dynamic-shadow
+    export KASAN_CFLAGS_TBI\=-DKASAN\=1\ -DKASAN_TBI\=1\ -fsanitize\=kernel-hwaddress\ -mllvm\ -hwasan-recover\=0\ -mllvm\ -hwasan-instrument-atomics\=0\ -mllvm\ -hwasan-instrument-stack\=1\ -mllvm\ -hwasan-generate-tags-with-calls\=1\ -mllvm\ -hwasan-instrument-with-calls\=1\ -mllvm\ -hwasan-use-short-granules\=0\ -mllvm\ -hwasan-memory-access-callback-prefix\=__asan_
+    export KASAN_DEFAULT_CFLAGS\=-DKASAN\=1\ -DKASAN_CLASSIC\=1\ -fsanitize\=address\ -mllvm\ -asan-globals-live-support\ -mllvm\ -asan-force-dynamic-shadow
+    export KEEP_PRIVATE_EXTERNS\=NO
+    export LD_DEPENDENCY_INFO_FILE\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/undefined_arch/Arcade_dependency_info.dat
+    export LD_EXPORT_SYMBOLS\=YES
+    export LD_GENERATE_MAP_FILE\=NO
+    export LD_MAP_FILE_PATH\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-LinkMap-normal-undefined_arch.txt
+    export LD_NO_PIE\=NO
+    export LD_QUOTE_LINKER_ARGUMENTS_FOR_COMPILER_DRIVER\=YES
+    export LD_RUNPATH_SEARCH_PATHS\=\ @executable_path/Frameworks
+    export LD_RUNPATH_SEARCH_PATHS_YES\=@loader_path/../Frameworks
+    export LD_SHARED_CACHE_ELIGIBLE\=Automatic
+    export LD_WARN_DUPLICATE_LIBRARIES\=NO
+    export LD_WARN_UNUSED_DYLIBS\=NO
+    export LEGACY_DEVELOPER_DIR\=/Applications/Xcode_26.3.app/Contents/PlugIns/Xcode3Core.ideplugin/Contents/SharedSupport/Developer
+    export LEX\=lex
+    export LIBRARY_DEXT_INSTALL_PATH\=/Library/DriverExtensions
+    export LIBRARY_FLAG_NOSPACE\=YES
+    export LIBRARY_FLAG_PREFIX\=-l
+    export LIBRARY_KEXT_INSTALL_PATH\=/Library/Extensions
+    export LIBRARY_SEARCH_PATHS\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos\ 
+    export LINKER_DISPLAYS_MANGLED_NAMES\=NO
+    export LINK_FILE_LIST_normal_arm64\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.LinkFileList
+    export LINK_OBJC_RUNTIME\=YES
+    export LINK_WITH_STANDARD_LIBRARIES\=YES
+    export LLVM_TARGET_TRIPLE_OS_VERSION\=ios17.0
+    export LLVM_TARGET_TRIPLE_VENDOR\=apple
+    export LM_AUX_CONST_METADATA_LIST_PATH_normal_arm64\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.SwiftConstValuesFileList
+    export LOCALIZATION_EXPORT_SUPPORTED\=YES
+    export LOCALIZATION_PREFERS_STRING_CATALOGS\=NO
+    export LOCALIZED_RESOURCES_FOLDER_PATH\=Arcade.app/en.lproj
+    export LOCALIZED_STRING_MACRO_NAMES\=NSLocalizedString\ CFCopyLocalizedString
+    export LOCALIZED_STRING_SWIFTUI_SUPPORT\=YES
+    export LOCAL_ADMIN_APPS_DIR\=/Applications/Utilities
+    export LOCAL_APPS_DIR\=/Applications
+    export LOCAL_DEVELOPER_DIR\=/Library/Developer
+    export LOCAL_LIBRARY_DIR\=/Library
+    export LOCROOT\=/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    export LOCSYMROOT\=/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    export MACH_O_TYPE\=mh_execute
+    export MAC_OS_X_PRODUCT_BUILD_VERSION\=24H241
+    export MAC_OS_X_VERSION_ACTUAL\=150803
+    export MAC_OS_X_VERSION_MAJOR\=150000
+    export MAC_OS_X_VERSION_MINOR\=150800
+    export MAKE_MERGEABLE\=NO
+    export MARKETING_VERSION\=3.2.4
+    export MERGEABLE_LIBRARY\=NO
+    export MERGED_BINARY_TYPE\=none
+    export MERGE_LINKED_LIBRARIES\=NO
+    export METAL_LIBRARY_FILE_BASE\=default
+    export METAL_LIBRARY_OUTPUT_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app
+    export MODULES_FOLDER_PATH\=Arcade.app/Modules
+    export MODULE_CACHE_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex
+    export MTL_ENABLE_DEBUG_INFO\=NO
+    export MTL_FAST_MATH\=YES
+    export NATIVE_ARCH\=x86_64
+    export NATIVE_ARCH_32_BIT\=i386
+    export NATIVE_ARCH_64_BIT\=x86_64
+    export NATIVE_ARCH_ACTUAL\=x86_64
+    export NO_COMMON\=YES
+    export OBJECT_FILE_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects
+    export OBJECT_FILE_DIR_normal\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal
+    export OBJROOT\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex
+    export ONLY_ACTIVE_ARCH\=NO
+    export OS\=MACOS
+    export OSAC\=/usr/bin/osacompile
+    export OTHER_LDFLAGS\=\ -lsqlite3\ -lz\ -framework\ Metal\ -framework\ MetalKit\ -framework\ AVFoundation\ -framework\ GameController\ /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Cores/srtp/libsrtp2.a
+    export PACKAGE_TYPE\=com.apple.package-type.wrapper.application
+    export PASCAL_STRINGS\=YES
+    export PATH\=/Applications/Xcode_26.3.app/Contents/SharedFrameworks/SwiftBuild.framework/Versions/A/PlugIns/SWBBuildService.bundle/Contents/PlugIns/SWBUniversalPlatformPlugin.bundle/Contents/Frameworks/SWBUniversalPlatform.framework/Resources:/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin:/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/local/bin:/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/libexec:/Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/usr/bin:/Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/usr/local/bin:/Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/local/bin:/Applications/Xcode_26.3.app/Contents/Developer/usr/bin:/Applications/Xcode_26.3.app/Contents/Developer/usr/local/bin:/usr/local/opt/rustup/bin:/usr/local/lib/ruby/gems/3.3.0/bin:/usr/local/opt/ruby@3.3/bin:/usr/local/opt/pipx_bin:/Users/runner/.cargo/bin:/usr/local/opt/curl/bin:/usr/local/bin:/usr/local/sbin:/Users/runner/bin:/Users/runner/.yarn/bin:/Users/runner/Library/Android/sdk/tools:/Users/runner/Library/Android/sdk/platform-tools:/Library/Frameworks/Python.framework/Versions/Current/bin:/Library/Frameworks/Mono.framework/Versions/Current/Commands:/usr/bin:/bin:/usr/sbin:/sbin:/Users/runner/.dotnet/tools
+    export PATH_PREFIXES_EXCLUDED_FROM_HEADER_DEPENDENCIES\=/usr/include\ /usr/local/include\ /System/Library/Frameworks\ /System/Library/PrivateFrameworks\ /Applications/Xcode_26.3.app/Contents/Developer/Headers\ /Applications/Xcode_26.3.app/Contents/Developer/SDKs\ /Applications/Xcode_26.3.app/Contents/Developer/Platforms
+    export PBDEVELOPMENTPLIST_PATH\=Arcade.app/pbdevelopment.plist
+    export PER_ARCH_MODULE_FILE_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/undefined_arch
+    export PER_ARCH_OBJECT_FILE_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/undefined_arch
+    export PER_VARIANT_OBJECT_FILE_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal
+    export PKGINFO_FILE_PATH\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/PkgInfo
+    export PKGINFO_PATH\=Arcade.app/PkgInfo
+    export PLATFORM_DEVELOPER_APPLICATIONS_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/Applications
+    export PLATFORM_DEVELOPER_BIN_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin
+    export PLATFORM_DEVELOPER_LIBRARY_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/Library
+    export PLATFORM_DEVELOPER_SDK_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs
+    export PLATFORM_DEVELOPER_TOOLS_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/Tools
+    export PLATFORM_DEVELOPER_USR_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr
+    export PLATFORM_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform
+    export PLATFORM_DISPLAY_NAME\=iOS
+    export PLATFORM_FAMILY_NAME\=iOS
+    export PLATFORM_NAME\=iphoneos
+    export PLATFORM_PREFERRED_ARCH\=arm64
+    export PLATFORM_PRODUCT_BUILD_VERSION\=23C57
+    export PLATFORM_REQUIRES_SWIFT_AUTOLINK_EXTRACT\=NO
+    export PLATFORM_REQUIRES_SWIFT_MODULEWRAP\=NO
+    export PLIST_FILE_OUTPUT_FORMAT\=binary
+    export PLUGINS_FOLDER_PATH\=Arcade.app/PlugIns
+    export PRECOMPS_INCLUDE_HEADERS_FROM_BUILT_PRODUCTS_DIR\=YES
+    export PRECOMP_DESTINATION_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/PrefixHeaders
+    export PRIVATE_HEADERS_FOLDER_PATH\=Arcade.app/PrivateHeaders
+    export PROCESSED_INFOPLIST_PATH\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/undefined_arch/Processed-Info.plist
+    export PRODUCT_BUNDLE_IDENTIFIER\=org.childhood.arcade
+    export PRODUCT_BUNDLE_PACKAGE_TYPE\=APPL
+    export PRODUCT_MODULE_NAME\=Arcade
+    export PRODUCT_NAME\=Arcade
+    export PRODUCT_SETTINGS_PATH\=/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Resources/Info.plist
+    export PRODUCT_TYPE\=com.apple.product-type.application
+    export PROFILING_CODE\=NO
+    export PROJECT\=Arcade
+    export PROJECT_DERIVED_FILE_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/DerivedSources
+    export PROJECT_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    export PROJECT_FILE_PATH\=/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Arcade.xcodeproj
+    export PROJECT_GUID\=2c0d80e2e7f6a6bf376e90b72db59846
+    export PROJECT_NAME\=Arcade
+    export PROJECT_TEMP_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build
+    export PROJECT_TEMP_ROOT\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex
+    export PROVISIONING_PROFILE_REQUIRED\=YES
+    export PROVISIONING_PROFILE_REQUIRED_YES_YES\=YES
+    export PROVISIONING_PROFILE_SUPPORTED\=YES
+    export PUBLIC_HEADERS_FOLDER_PATH\=Arcade.app/Headers
+    export RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET\=15.0
+    export RECURSIVE_SEARCH_PATHS_FOLLOW_SYMLINKS\=YES
+    export REMOVE_CVS_FROM_RESOURCES\=YES
+    export REMOVE_GIT_FROM_RESOURCES\=YES
+    export REMOVE_HEADERS_FROM_EMBEDDED_BUNDLES\=YES
+    export REMOVE_HG_FROM_RESOURCES\=YES
+    export REMOVE_STATIC_EXECUTABLES_FROM_EMBEDDED_BUNDLES\=YES
+    export REMOVE_SVN_FROM_RESOURCES\=YES
+    export RESCHEDULE_INDEPENDENT_HEADERS_PHASES\=YES
+    export REZ_COLLECTOR_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/ResourceManagerResources
+    export REZ_OBJECTS_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/ResourceManagerResources/Objects
+    export REZ_SEARCH_PATHS\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos\ 
+    export RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES\=NO
+    export RUNTIME_EXCEPTION_ALLOW_JIT\=NO
+    export RUNTIME_EXCEPTION_ALLOW_UNSIGNED_EXECUTABLE_MEMORY\=NO
+    export RUNTIME_EXCEPTION_DEBUGGING_TOOL\=NO
+    export RUNTIME_EXCEPTION_DISABLE_EXECUTABLE_PAGE_PROTECTION\=NO
+    export RUNTIME_EXCEPTION_DISABLE_LIBRARY_VALIDATION\=NO
+    export SCAN_ALL_SOURCE_FILES_FOR_INCLUDES\=NO
+    export SCRIPTS_FOLDER_PATH\=Arcade.app/Scripts
+    export SCRIPT_INPUT_FILE_COUNT\=0
+    export SCRIPT_INPUT_FILE_LIST_COUNT\=0
+    export SCRIPT_OUTPUT_FILE_COUNT\=0
+    export SCRIPT_OUTPUT_FILE_LIST_COUNT\=0
+    export SDKROOT\=/Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk
+    export SDK_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk
+    export SDK_DIR_iphoneos\=/Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk
+    export SDK_DIR_iphoneos26_2\=/Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk
+    export SDK_NAME\=iphoneos26.2
+    export SDK_NAMES\=iphoneos26.2
+    export SDK_PRODUCT_BUILD_VERSION\=23C57
+    export SDK_STAT_CACHE_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd
+    export SDK_STAT_CACHE_ENABLE\=YES
+    export SDK_STAT_CACHE_PATH\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/SDKStatCaches.noindex/iphoneos26.2-23C57-2dd23b4ebda140f7210d155ff1243552.sdkstatcache
+    export SDK_VERSION\=26.2
+    export SDK_VERSION_ACTUAL\=260200
+    export SDK_VERSION_MAJOR\=260000
+    export SDK_VERSION_MINOR\=260200
+    export SED\=/usr/bin/sed
+    export SEPARATE_STRIP\=NO
+    export SEPARATE_SYMBOL_EDIT\=NO
+    export SET_DIR_MODE_OWNER_GROUP\=YES
+    export SET_FILE_MODE_OWNER_GROUP\=NO
+    export SHALLOW_BUNDLE\=YES
+    export SHALLOW_BUNDLE_TRIPLE\=ios
+    export SHALLOW_BUNDLE_ios_macabi\=NO
+    export SHALLOW_BUNDLE_macos\=NO
+    export SHARED_DERIVED_FILE_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/DerivedSources
+    export SHARED_FRAMEWORKS_FOLDER_PATH\=Arcade.app/SharedFrameworks
+    export SHARED_PRECOMPS_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/PrecompiledHeaders
+    export SHARED_SUPPORT_FOLDER_PATH\=Arcade.app/SharedSupport
+    export SKIP_INSTALL\=NO
+    export SOURCE_ROOT\=/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    export SRCROOT\=/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    export STRINGSDATA_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/undefined_arch
+    export STRINGSDATA_ROOT\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build
+    export STRINGS_FILE_INFOPLIST_RENAME\=YES
+    export STRINGS_FILE_OUTPUT_ENCODING\=binary
+    export STRING_CATALOG_GENERATE_SYMBOLS\=NO
+    export STRIP_BITCODE_FROM_COPIED_FILES\=YES
+    export STRIP_INSTALLED_PRODUCT\=YES
+    export STRIP_STYLE\=all
+    export STRIP_SWIFT_SYMBOLS\=YES
+    export SUPPORTED_DEVICE_FAMILIES\=1,2
+    export SUPPORTED_PLATFORMS\=iphoneos\ iphonesimulator
+    export SUPPORTS_MACCATALYST\=NO
+    export SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD\=YES
+    export SUPPORTS_ON_DEMAND_RESOURCES\=YES
+    export SUPPORTS_TEXT_BASED_API\=NO
+    export SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD\=YES
+    export SUPPRESS_WARNINGS\=NO
+    export SWIFT_COMPILATION_MODE\=wholemodule
+    export SWIFT_EMIT_CONST_VALUE_PROTOCOLS\=AppIntent\ EntityQuery\ AppEntity\ TransientEntity\ AppEnum\ AppShortcutProviding\ AppShortcutsProvider\ AnyResolverProviding\ AppIntentsPackage\ DynamicOptionsProvider\ _IntentValueRepresentable\ _AssistantIntentsProvider\ _GenerativeFunctionExtractable\ IntentValueQuery\ Resolver\ AppExtension\ ExtensionPointDefining
+    export SWIFT_EMIT_LOC_STRINGS\=NO
+    export SWIFT_ENABLE_EXPLICIT_MODULES\=YES
+    export SWIFT_OBJC_BRIDGING_HEADER\=Bridge/ZlibBridge.h
+    export SWIFT_OPTIMIZATION_LEVEL\=-O
+    export SWIFT_PLATFORM_TARGET_PREFIX\=ios
+    export SWIFT_RESPONSE_FILE_PATH_normal_arm64\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.SwiftFileList
+    export SWIFT_STRICT_CONCURRENCY\=minimal
+    export SWIFT_VERSION\=5.9
+    export SYMROOT\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products
+    export SYSTEM_ADMIN_APPS_DIR\=/Applications/Utilities
+    export SYSTEM_APPS_DIR\=/Applications
+    export SYSTEM_CORE_SERVICES_DIR\=/System/Library/CoreServices
+    export SYSTEM_DEMOS_DIR\=/Applications/Extras
+    export SYSTEM_DEVELOPER_APPS_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Applications
+    export SYSTEM_DEVELOPER_BIN_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/usr/bin
+    export SYSTEM_DEVELOPER_DEMOS_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Applications/Utilities/Built\ Examples
+    export SYSTEM_DEVELOPER_DIR\=/Applications/Xcode_26.3.app/Contents/Developer
+    export SYSTEM_DEVELOPER_DOC_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/ADC\ Reference\ Library
+    export SYSTEM_DEVELOPER_GRAPHICS_TOOLS_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Applications/Graphics\ Tools
+    export SYSTEM_DEVELOPER_JAVA_TOOLS_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Applications/Java\ Tools
+    export SYSTEM_DEVELOPER_PERFORMANCE_TOOLS_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Applications/Performance\ Tools
+    export SYSTEM_DEVELOPER_RELEASENOTES_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/ADC\ Reference\ Library/releasenotes
+    export SYSTEM_DEVELOPER_TOOLS\=/Applications/Xcode_26.3.app/Contents/Developer/Tools
+    export SYSTEM_DEVELOPER_TOOLS_DOC_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/ADC\ Reference\ Library/documentation/DeveloperTools
+    export SYSTEM_DEVELOPER_TOOLS_RELEASENOTES_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/ADC\ Reference\ Library/releasenotes/DeveloperTools
+    export SYSTEM_DEVELOPER_USR_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/usr
+    export SYSTEM_DEVELOPER_UTILITIES_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Applications/Utilities
+    export SYSTEM_DEXT_INSTALL_PATH\=/System/Library/DriverExtensions
+    export SYSTEM_DOCUMENTATION_DIR\=/Library/Documentation
+    export SYSTEM_EXTENSIONS_FOLDER_PATH\=Arcade.app/SystemExtensions
+    export SYSTEM_EXTENSIONS_FOLDER_PATH_SHALLOW_BUNDLE_NO\=Arcade.app/Library/SystemExtensions
+    export SYSTEM_EXTENSIONS_FOLDER_PATH_SHALLOW_BUNDLE_YES\=Arcade.app/SystemExtensions
+    export SYSTEM_KEXT_INSTALL_PATH\=/System/Library/Extensions
+    export SYSTEM_LIBRARY_DIR\=/System/Library
+    export TAPI_DEMANGLE\=YES
+    export TAPI_ENABLE_PROJECT_HEADERS\=NO
+    export TAPI_LANGUAGE\=objective-c
+    export TAPI_LANGUAGE_STANDARD\=compiler-default
+    export TAPI_USE_SRCROOT\=YES
+    export TAPI_VERIFY_MODE\=Pedantic
+    export TARGETED_DEVICE_FAMILY\=1,2
+    export TARGETNAME\=Arcade
+    export TARGET_BUILD_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos
+    export TARGET_NAME\=Arcade
+    export TARGET_TEMP_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build
+    export TEMP_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build
+    export TEMP_FILES_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build
+    export TEMP_FILE_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build
+    export TEMP_ROOT\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex
+    export TEMP_SANDBOX_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/TemporaryTaskSandboxes
+    export TEST_FRAMEWORK_SEARCH_PATHS\=\ /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/Library/Frameworks\ /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk/Developer/Library/Frameworks
+    export TEST_LIBRARY_SEARCH_PATHS\=\ /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib
+    export TOOLCHAINS\=com.apple.dt.toolchain.XcodeDefault
+    export TOOLCHAIN_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain
+    export TREAT_MISSING_BASELINES_AS_TEST_FAILURES\=NO
+    export TREAT_MISSING_SCRIPT_PHASE_OUTPUTS_AS_ERRORS\=NO
+    export UID\=501
+    export UNINSTALLED_PRODUCTS_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/UninstalledProducts
+    export UNLOCALIZED_RESOURCES_FOLDER_PATH\=Arcade.app
+    export UNLOCALIZED_RESOURCES_FOLDER_PATH_SHALLOW_BUNDLE_NO\=Arcade.app/Resources
+    export UNLOCALIZED_RESOURCES_FOLDER_PATH_SHALLOW_BUNDLE_YES\=Arcade.app
+    export UNSTRIPPED_PRODUCT\=NO
+    export USER\=runner
+    export USER_APPS_DIR\=/Users/runner/Applications
+    export USER_LIBRARY_DIR\=/Users/runner/Library
+    export USE_DYNAMIC_NO_PIC\=YES
+    export USE_HEADERMAP\=YES
+    export USE_HEADER_SYMLINKS\=NO
+    export VALIDATE_DEVELOPMENT_ASSET_PATHS\=YES_ERROR
+    export VALIDATE_PRODUCT\=NO
+    export VALID_ARCHS\=arm64\ arm64e\ armv7\ armv7s
+    export VERBOSE_PBXCP\=NO
+    export VERSIONPLIST_PATH\=Arcade.app/version.plist
+    export VERSION_INFO_BUILDER\=runner
+    export VERSION_INFO_FILE\=Arcade_vers.c
+    export VERSION_INFO_STRING\=\"@\(\#\)PROGRAM:Arcade\ \ PROJECT:Arcade-1\"
+    export WORKSPACE_DIR\=/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Arcade.xcodeproj
+    export WRAPPER_EXTENSION\=app
+    export WRAPPER_NAME\=Arcade.app
+    export WRAPPER_SUFFIX\=.app
+    export WRAP_ASSET_PACKS_IN_SEPARATE_DIRECTORIES\=NO
+    export XCODE_APP_SUPPORT_DIR\=/Applications/Xcode_26.3.app/Contents/Developer/Library/Xcode
+    export XCODE_PRODUCT_BUILD_VERSION\=17C529
+    export XCODE_VERSION_ACTUAL\=2630
+    export XCODE_VERSION_MAJOR\=2600
+    export XCODE_VERSION_MINOR\=2630
+    export XPCSERVICES_FOLDER_PATH\=Arcade.app/XPCServices
+    export YACC\=yacc
+    export _DISCOVER_COMMAND_LINE_LINKER_INPUTS\=YES
+    export _DISCOVER_COMMAND_LINE_LINKER_INPUTS_INCLUDE_WL\=YES
+    export _LD_MULTIARCH\=YES
+    export _WRAPPER_CONTENTS_DIR_SHALLOW_BUNDLE_NO\=/Contents
+    export _WRAPPER_PARENT_PATH_SHALLOW_BUNDLE_NO\=/..
+    export _WRAPPER_RESOURCES_DIR_SHALLOW_BUNDLE_NO\=/Resources
+    export __DIAGNOSE_DEPRECATED_ARCHS\=YES
+    export __IS_NOT_MACOS\=YES
+    export __IS_NOT_MACOS_macosx\=NO
+    export __IS_NOT_SIMULATOR\=YES
+    export __IS_NOT_SIMULATOR_simulator\=NO
+    export arch\=undefined_arch
+    export variant\=normal
+    /bin/sh -c /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Script-FBAE7C34D15D58DBA3526C96.sh
+
+ProcessInfoPlistFile /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app/Info.plist /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Resources/Info.plist (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    builtin-infoPlistUtility /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Resources/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -requiredArchitecture arm64 -o /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app/Info.plist
+
+CpResource /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app/web /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Resources/web (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Resources/web /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app
+
+CpResource /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app/dylib-map.tsv /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Cores/dylib-map.tsv (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Cores/dylib-map.tsv /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app
+
+CpResource /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app/NativeArcade.js /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/NativeArcade.js (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/NativeArcade.js /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app
+
+CpResource /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app/CORES.lock.json /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Cores/CORES.lock.json (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Cores/CORES.lock.json /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app
+
+SwiftDriver Arcade normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    builtin-SwiftDriver -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Arcade -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk -target arm64-apple-ios17.0 -g -module-cache-path /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos -F /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos -c -num-threads 4 -Xcc -ivfsstatcache -Xcc /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/SDKStatCaches.noindex/iphoneos26.2-23C57-2dd23b4ebda140f7210d155ff1243552.sdkstatcache -output-file-map /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-generated-files.hmap -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-own-target-headers.hmap -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-project-headers.hmap -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Cores/srtp/include -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade-Swift.h -import-objc-header /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/ZlibBridge.h -working-directory /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios -no-emit-module-separately-wmo
+
+SwiftDriver\ Compilation Arcade normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    builtin-Swift-Compilation -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Arcade -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk -target arm64-apple-ios17.0 -g -module-cache-path /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos -F /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos -c -num-threads 4 -Xcc -ivfsstatcache -Xcc /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/SDKStatCaches.noindex/iphoneos26.2-23C57-2dd23b4ebda140f7210d155ff1243552.sdkstatcache -output-file-map /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-generated-files.hmap -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-own-target-headers.hmap -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-project-headers.hmap -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Cores/srtp/include -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade-Swift.h -import-objc-header /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/ZlibBridge.h -working-directory /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios -no-emit-module-separately-wmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/ptrauth-1LR6TR0DFWK5SHT7BB45XB7GO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_Builtin_float-3BW61F7YHV2V17Z7P0PWJLARI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_Builtin_stdarg-3Z440RZI5Y922ZIWB2TXEREY1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/SwiftShims-ALTURQYHSUFFNL3565HYTRKZM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_AvailabilityInternal-777C7FAX4XOMYDX6VKISE5Z4K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/ptrcheck-9L2NNZWM7GC6W85BQN5WBFTNA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_Builtin_stdbool-BI1SJDQ4L148U6D5YGM0OJ2CS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_SwiftConcurrencyShims-JBEZWD45E787IBES88ET9U0O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/DeveloperToolsSupport-7ZOK6CY24STMUUU6GGJPEM44W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_Builtin_stddef-E9N5EBCS7LIVJYZSGXLHE7SGS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_DarwinFoundation1-13TP9CQA848L7C353APKU98ZW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/SQLite3-6EACS6MWXXHB91HMPKE06STG0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_DarwinFoundation2-AN5COT29P1R6GXYA4REOSVRTW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_Builtin_limits-54E3G3YAIBL8JN9QE1WNPQP3R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_Builtin_stdint-769P1ZUZ92ST76DT5LXWVVXC8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/sys_types-50UPEEHOFCRWST8X2544MGB4E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_Builtin_tgmath-2SENIJVDT6Q1TOSXC5VC4A62F.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_DarwinFoundation3-9L63MAUJ92RSYIWOHSMZL9W7S.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_Builtin_stdatomic-648MZ3BRUTAK81OX55ZCB98Q4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_Builtin_intrinsics-1SWP0FLTM14KDMS7YPW9KQ7G5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_Builtin_inttypes-CULTU54XJ2GALF6FG3GMY3B0C.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/zlib-EQ9WNF2A9J9THM28DOOG6QZN0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Darwin-2GO6C9SJE80XY4D6LU97WQTBH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/simd-AA9ZUY88FTW2NF2WJWUZR1NO5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/MachO-ESXWF760IY2TENSSP6QHBR7RI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/ObjectiveC-6J3UMJYO8QN0O5ER2WBEAT0D6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/os_object-BPPTQHKSQ7XWCLK9S9CY5EZQ9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/os_workgroup-BN8STKAO7OV2P5SRR46F1Z87S.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Dispatch-8M4FAJJ5BMMLAUMAJ6IAMJ4BC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/XPC-WKK6SZBEFWSRZELPROXDVBW7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/dnssd-98D1OFZ11WTR7QRANTQRVLO2H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreFoundation-A3EVU2KOS6SAXVGWFRIP54FWH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/os-99K0RNZ00G4X666TM6LCJCP31.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreServices-7NNCJ5HBMBYN2WEB1I278Y9TA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CFNetwork-AOOV3ABF0SC2VSFO8J9B3Q5B6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreGraphics-A4BAPXYDX85OJ6VEZZOOKGMT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Spatial-CZDVBILSN3P6KQ7P8L7RZ2Y9A.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Security-E5K1NZARWKMHMJT9YGFWVW3HL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreAudioTypes-70S4Y7A9682VLEYZAVVD3SM7N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreAudio-120R7PAO3PZKJJGEW3SAA06I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreText-CEOA5BTFXRNFDK36Z5GAQGAPT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/ImageIO-4MAE8L1KQH80V5YZEZ7F7HIF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Foundation-66DN34K9R4O8ZPPQBLL21SF7B.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/UniformTypeIdentifiers-A6TSB2YJOXN7JZYBAM2JJ8D8Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/UIUtilities-7XCBTVGB2P8XRPMGNTNWYWH3C.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Symbols-52ZIHJP0S8UA1D4H43RJ66YYM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/FileProvider-7PZEUVGQJQKUAX84ZQ0WY0G4G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/UserNotifications-2I4GTVXVB7DG7K2ED0WDISGBY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/LocalAuthentication-D4AKQIGAL7MMXNUJ8B92Y7X82.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Accessibility-8BDCKWCG4HH0Y57VZBZNIOMP3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Network-BWKNHWTYNWD6SFWWYA8RQPKWJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreTransferable-4BBTGH50F4FQV97TFG2K84I59.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreData-4HNHJAYYJSPSQXYSP1DH77LSZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/DataDetection-CX62SFGF8B27FNCDV3CZE53MA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/OSLog-8ISCLM3L2QX0FBPLGXPFPT6TT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreMIDI-9OBKD98ZAL2P1SLYPEPWYTSTB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/AVRouting-5XV0QXDA1F0TY9TQK23CVWIR7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/IOSurface-5HZFMN9L38T83TEGPXFV44UOV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/ModelIO-15O9KZPI4BZ68Y23FTWTM048N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/AudioToolbox-DCWEP6X58V212UD2730F9APXS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/OpenGLES-BQKC5X7N02A1HD6X0YP766C9F.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Metal-A3HJG4PTWVUD2YNJS214VPFD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreVideo-4VVVPF8AJXQGFLP8A1OECYYQW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/QuartzCore-7R5LCG5AF72XK0HJTD6GPIQVU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreImage-9KFRW695IJS6DQPQUAETCQRJL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreMedia-4MKWYX4HS670OY7CCGSQ8BCOU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/SwiftUICore-6VIOLBVEM99UEFLKG5AQQRURU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/UIKit-9W2UDWMAYPE4TD43FMSEW4KN9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/VideoToolbox-ER4PSKH1YJ2LYKZL61YBJMHRW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/MediaToolbox-DDX18SUG8AX44N020G525RMD1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/AVFAudio-9L3SDSZMI1Q92ON8HUCYSJX2C.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/AVFoundation-D7GHL1N3H3INQR3I52XGJ4SBP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/GameController-6KO0EP47V0WN2PCMVN0JE9GHJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/MetalKit-5SGJ9PXW8CYOPP6KEFOKD5UJD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/SafariServices-24CM7OKPBR00YPQGEVVC0CNN8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/AuthenticationServices-72VMG3KX0WP68XGATI1SPB1BW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/SwiftUI-9KTLDPJ6HVN8WPX23MS48B00W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/WebKit-7N7IJ3Z43GMXICODVPX8N7PIU.pcm
+
+SwiftGeneratePch normal arm64 Compiling\ bridging\ header (in target 'Arcade' from project 'Arcade')
+
+SwiftDriverJobDiscovery normal arm64 Compiling bridging header (in target 'Arcade' from project 'Arcade')
+
+SwiftCompile normal arm64 Compiling\ AacEncoder.swift,\ ArcadeApp.swift,\ ArcadeCheats.swift,\ ArcadeError.swift,\ AudioOutput.swift,\ BridgeRouter.swift,\ Capabilities.swift,\ CheatLibrary.swift,\ CoreRegistry.swift,\ CoverStore.swift,\ CrashLog.swift,\ DeviceProof.swift,\ DocumentPicker.swift,\ EngineHost.swift,\ GLRenderTarget.swift,\ GameScreen.swift,\ GameSession.swift,\ GameStore.swift,\ GamepadBridge.swift,\ H264Encoder.swift,\ ImportService.swift,\ LibretroCore.swift,\ ManifestVerifier.swift,\ MediaSchemeHandler.swift,\ MemberCenter.swift,\ MetalScreen.swift,\ NetplayCoordinator.swift,\ NetplayPanel.swift,\ NetplayService.swift,\ NetplayWire.swift,\ Paths.swift,\ PromptBridge.swift,\ PspStreamSession.swift,\ ReleaseUpdater.swift,\ RemoteCatalogService.swift,\ RemoteCatalogStore.swift,\ RemoteInstallService.swift,\ ResourceService.swift,\ RootView.swift,\ RtpSender.swift,\ SafariPresenter.swift,\ SaveStore.swift,\ SrtpContext.swift,\ StreamInvitation.swift,\ StreamScaler.swift,\ StreamStatusView.swift,\ StreamWire.swift,\ SyncBridge.swift,\ WebHost.swift,\ ZipArchive.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Stream/AacEncoder.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/App/ArcadeApp.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/ArcadeCheats.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/ArcadeError.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/AudioOutput.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/BridgeRouter.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/Capabilities.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/CheatLibrary.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/CoreRegistry.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/CoverStore.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/App/CrashLog.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/DeviceProof.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/DocumentPicker.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/EngineHost.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/App/GameScreen.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GameSession.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/GameStore.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GamepadBridge.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Stream/H264Encoder.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/ImportService.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/LibretroCore.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/ManifestVerifier.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/MediaSchemeHandler.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/MemberCenter.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/MetalScreen.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Netplay/NetplayCoordinator.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Netplay/NetplayPanel.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Netplay/NetplayService.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Netplay/NetplayWire.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/Paths.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/PromptBridge.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Stream/PspStreamSession.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/ReleaseUpdater.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/RemoteCatalogService.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/RemoteCatalogStore.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/RemoteInstallService.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/ResourceService.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/App/RootView.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Stream/RtpSender.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/SafariPresenter.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/SaveStore.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Stream/SrtpContext.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Stream/StreamInvitation.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Stream/StreamScaler.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Stream/StreamStatusView.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Stream/StreamWire.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/SyncBridge.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/WebHost.swift /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/ZipArchive.swift /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/SafariServices.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/FileProvider.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/XPC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/UIKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/CoreTransferable.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/WebKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/Foundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/CoreMIDI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/CoreGraphics.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/CoreImage.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/os.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/_DarwinFoundation3.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/Metal.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/simd.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/CoreMedia.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/OSLog.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/QuartzCore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/AVFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/System.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/CoreData.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/GameController.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/_StringProcessing.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/AVFAudio.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/UniformTypeIdentifiers.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/CoreFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/Distributed.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/Swift.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/Darwin.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/_DarwinFoundation2.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/Accessibility.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/CoreVideo.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/_Builtin_float.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/Combine.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/AuthenticationServices.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/_DarwinFoundation1.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/MetalKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/DataDetection.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/Observation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/ObjectiveC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/Synchronization.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/Network.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/Spatial.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/SwiftUICore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/CoreText.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/ModelIO.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/VideoToolbox.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/Symbols.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/CryptoKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/LocalAuthentication.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/AudioToolbox.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/_Concurrency.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/Dispatch.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/_WebKit_SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/CoreAudio.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.2/DeveloperToolsSupport.swiftmodule/arm64e-apple-ios.swiftmodule /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/GameController-6KO0EP47V0WN2PCMVN0JE9GHJ.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/FileProvider-7PZEUVGQJQKUAX84ZQ0WY0G4G.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/ptrauth-1LR6TR0DFWK5SHT7BB45XB7GO.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/UniformTypeIdentifiers-A6TSB2YJOXN7JZYBAM2JJ8D8Z.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreVideo-4VVVPF8AJXQGFLP8A1OECYYQW.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/ImageIO-4MAE8L1KQH80V5YZEZ7F7HIF.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/SwiftUI-9KTLDPJ6HVN8WPX23MS48B00W.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Spatial-CZDVBILSN3P6KQ7P8L7RZ2Y9A.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/os_workgroup-BN8STKAO7OV2P5SRR46F1Z87S.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_Builtin_stddef-E9N5EBCS7LIVJYZSGXLHE7SGS.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/AudioToolbox-DCWEP6X58V212UD2730F9APXS.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/MachO-ESXWF760IY2TENSSP6QHBR7RI.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Foundation-66DN34K9R4O8ZPPQBLL21SF7B.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Darwin-2GO6C9SJE80XY4D6LU97WQTBH.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_Builtin_stdarg-3Z440RZI5Y922ZIWB2TXEREY1.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreMedia-4MKWYX4HS670OY7CCGSQ8BCOU.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_AvailabilityInternal-777C7FAX4XOMYDX6VKISE5Z4K.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/VideoToolbox-ER4PSKH1YJ2LYKZL61YBJMHRW.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/OSLog-8ISCLM3L2QX0FBPLGXPFPT6TT.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Symbols-52ZIHJP0S8UA1D4H43RJ66YYM.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreImage-9KFRW695IJS6DQPQUAETCQRJL.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CFNetwork-AOOV3ABF0SC2VSFO8J9B3Q5B6.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/WebKit-7N7IJ3Z43GMXICODVPX8N7PIU.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreAudio-120R7PAO3PZKJJGEW3SAA06I.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/OpenGLES-BQKC5X7N02A1HD6X0YP766C9F.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_DarwinFoundation2-AN5COT29P1R6GXYA4REOSVRTW.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/os_object-BPPTQHKSQ7XWCLK9S9CY5EZQ9.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/QuartzCore-7R5LCG5AF72XK0HJTD6GPIQVU.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreTransferable-4BBTGH50F4FQV97TFG2K84I59.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/UIKit-9W2UDWMAYPE4TD43FMSEW4KN9.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Network-BWKNHWTYNWD6SFWWYA8RQPKWJ.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/sys_types-50UPEEHOFCRWST8X2544MGB4E.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreFoundation-A3EVU2KOS6SAXVGWFRIP54FWH.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/ObjectiveC-6J3UMJYO8QN0O5ER2WBEAT0D6.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/SwiftShims-ALTURQYHSUFFNL3565HYTRKZM.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/ptrcheck-9L2NNZWM7GC6W85BQN5WBFTNA.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_Builtin_stdint-769P1ZUZ92ST76DT5LXWVVXC8.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/UserNotifications-2I4GTVXVB7DG7K2ED0WDISGBY.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/MetalKit-5SGJ9PXW8CYOPP6KEFOKD5UJD.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_SwiftConcurrencyShims-JBEZWD45E787IBES88ET9U0O.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_Builtin_inttypes-CULTU54XJ2GALF6FG3GMY3B0C.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_Builtin_intrinsics-1SWP0FLTM14KDMS7YPW9KQ7G5.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_Builtin_limits-54E3G3YAIBL8JN9QE1WNPQP3R.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_Builtin_stdatomic-648MZ3BRUTAK81OX55ZCB98Q4.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_DarwinFoundation3-9L63MAUJ92RSYIWOHSMZL9W7S.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Metal-A3HJG4PTWVUD2YNJS214VPFD.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreText-CEOA5BTFXRNFDK36Z5GAQGAPT.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreMIDI-9OBKD98ZAL2P1SLYPEPWYTSTB.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_Builtin_stdbool-BI1SJDQ4L148U6D5YGM0OJ2CS.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/SQLite3-6EACS6MWXXHB91HMPKE06STG0.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/os-99K0RNZ00G4X666TM6LCJCP31.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/UIUtilities-7XCBTVGB2P8XRPMGNTNWYWH3C.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/AVRouting-5XV0QXDA1F0TY9TQK23CVWIR7.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreData-4HNHJAYYJSPSQXYSP1DH77LSZ.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/AVFoundation-D7GHL1N3H3INQR3I52XGJ4SBP.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/AVFAudio-9L3SDSZMI1Q92ON8HUCYSJX2C.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/dnssd-98D1OFZ11WTR7QRANTQRVLO2H.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/SwiftUICore-6VIOLBVEM99UEFLKG5AQQRURU.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/ModelIO-15O9KZPI4BZ68Y23FTWTM048N.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreServices-7NNCJ5HBMBYN2WEB1I278Y9TA.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/LocalAuthentication-D4AKQIGAL7MMXNUJ8B92Y7X82.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/DataDetection-CX62SFGF8B27FNCDV3CZE53MA.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/XPC-WKK6SZBEFWSRZELPROXDVBW7.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreGraphics-A4BAPXYDX85OJ6VEZZOOKGMT.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Dispatch-8M4FAJJ5BMMLAUMAJ6IAMJ4BC.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/DeveloperToolsSupport-7ZOK6CY24STMUUU6GGJPEM44W.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Accessibility-8BDCKWCG4HH0Y57VZBZNIOMP3.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/AuthenticationServices-72VMG3KX0WP68XGATI1SPB1BW.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Security-E5K1NZARWKMHMJT9YGFWVW3HL.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/simd-AA9ZUY88FTW2NF2WJWUZR1NO5.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/CoreAudioTypes-70S4Y7A9682VLEYZAVVD3SM7N.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/SafariServices-24CM7OKPBR00YPQGEVVC0CNN8.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/MediaToolbox-DDX18SUG8AX44N020G525RMD1.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/IOSurface-5HZFMN9L38T83TEGPXFV44UOV.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_DarwinFoundation1-13TP9CQA848L7C353APKU98ZW.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_Builtin_tgmath-2SENIJVDT6Q1TOSXC5VC4A62F.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/_Builtin_float-3BW61F7YHV2V17Z7P0PWJLARI.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/zlib-EQ9WNF2A9J9THM28DOOG6QZN0.pcm /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade-dependencies-1.json /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade-primary-Bridging-header.pch (in target 'Arcade' from project 'Arcade')
+
+CompileSwift normal arm64 (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/CheatLibrary.swift:136:71: warning: left side of nil coalescing operator '??' has non-optional type 'Any', so the right side is never used
+                "bytes": (resource["bytes"] as? NSNumber)?.int64Value ?? 0,
+                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~
+                                                                     
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/CheatLibrary.swift:133:28: warning: expression implicitly coerced from 'String?' to 'Any'
+                "version": resource["version"] as? String ?? "",
+                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/CheatLibrary.swift:133:59: note: provide a default value to avoid this warning
+                "version": resource["version"] as? String ?? "",
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+                                                                ?? <#default value#>
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/CheatLibrary.swift:133:59: note: force-unwrap the value to avoid this warning
+                "version": resource["version"] as? String ?? "",
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+                                                               !
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/CheatLibrary.swift:133:59: note: explicitly cast to 'Any' with 'as Any' to silence this warning
+                "version": resource["version"] as? String ?? "",
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+                                                                as Any
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/CheatLibrary.swift:136:26: warning: expression implicitly coerced from 'Int64?' to 'Any'
+                "bytes": (resource["bytes"] as? NSNumber)?.int64Value ?? 0,
+                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/CheatLibrary.swift:136:60: note: provide a default value to avoid this warning
+                "bytes": (resource["bytes"] as? NSNumber)?.int64Value ?? 0,
+                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+                                                                      ?? <#default value#>
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/CheatLibrary.swift:136:60: note: force-unwrap the value to avoid this warning
+                "bytes": (resource["bytes"] as? NSNumber)?.int64Value ?? 0,
+                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+                                                                     !
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/CheatLibrary.swift:136:60: note: explicitly cast to 'Any' with 'as Any' to silence this warning
+                "bytes": (resource["bytes"] as? NSNumber)?.int64Value ?? 0,
+                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+                                                                      as Any
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/DeviceProof.swift:135:30: warning: no calls to throwing functions occur within 'try' expression
+        } else if let made = try? P256.Signing.PrivateKey() {
+                             ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:28:26: warning: 'EAGLContext' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+    private let context: EAGLContext
+                         ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:44:29: warning: 'EAGLContext' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+        guard let context = EAGLContext(api: api) else { return nil }
+                            ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:49:9: warning: 'EAGLContext' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+        EAGLContext.setCurrent(context)
+        ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:51:15: warning: 'CVOpenGLESTextureCacheCreate' was deprecated in iOS 12.0: OpenGL/OpenGLES is no longer supported. Use Metal APIs instead. (Define COREVIDEO_SILENCE_GL_DEPRECATION to silence these warnings)
+        guard CVOpenGLESTextureCacheCreate(kCFAllocatorDefault, nil, context, nil, &cache) == kCVReturnSuccess,
+              ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:54:9: warning: 'glGenFramebuffers' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+        glGenFramebuffers(1, &framebuffer)
+        ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:56:9: warning: 'glBindFramebuffer' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+        glBindFramebuffer(GLenum(GL_FRAMEBUFFER), framebuffer)
+        ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:57:9: warning: 'glGenRenderbuffers' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+        glGenRenderbuffers(1, &depthRenderbuffer)
+        ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:60:13: warning: 'glBindRenderbuffer' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+            glBindRenderbuffer(GLenum(GL_RENDERBUFFER), depthRenderbuffer)
+            ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:61:13: warning: 'glRenderbufferStorage' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+            glRenderbufferStorage(GLenum(GL_RENDERBUFFER), GLenum(0x88F0), GLsizei(width), GLsizei(height))
+            ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:62:13: warning: 'glFramebufferRenderbuffer' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+            glFramebufferRenderbuffer(GLenum(GL_FRAMEBUFFER), GLenum(GL_DEPTH_ATTACHMENT), GLenum(GL_RENDERBUFFER), depthRenderbuffer)
+            ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:63:13: warning: 'glFramebufferRenderbuffer' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+            glFramebufferRenderbuffer(GLenum(GL_FRAMEBUFFER), GLenum(GL_STENCIL_ATTACHMENT), GLenum(GL_RENDERBUFFER), depthRenderbuffer)
+            ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:66:15: warning: 'glCheckFramebufferStatus' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+        guard glCheckFramebufferStatus(GLenum(GL_FRAMEBUFFER)) == GLenum(GL_FRAMEBUFFER_COMPLETE) else { return nil }
+              ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:74:12: warning: 'EAGLContext' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+        if EAGLContext.current() !== context { EAGLContext.setCurrent(context) }
+           ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:74:48: warning: 'EAGLContext' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+        if EAGLContext.current() !== context { EAGLContext.setCurrent(context) }
+                                               ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:81:9: warning: 'glBindFramebuffer' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+        glBindFramebuffer(GLenum(GL_FRAMEBUFFER), framebuffer)
+        ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:82:9: warning: 'glFinish()' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+        glFinish()
+        ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:98:9: warning: 'EAGLContext' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+        EAGLContext.setCurrent(context)
+        ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:101:13: warning: 'glDeleteRenderbuffers' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+            glDeleteRenderbuffers(1, &name)
+            ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:106:13: warning: 'glDeleteFramebuffers' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+            glDeleteFramebuffers(1, &name)
+            ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:111:13: warning: 'CVOpenGLESTextureCacheFlush' was deprecated in iOS 12.0: OpenGL/OpenGLES is no longer supported. Use Metal APIs instead. (Define COREVIDEO_SILENCE_GL_DEPRECATION to silence these warnings)
+            CVOpenGLESTextureCacheFlush(textureCache, 0)
+            ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:122:9: warning: 'glBindFramebuffer' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+        glBindFramebuffer(GLenum(GL_FRAMEBUFFER), framebuffer)
+        ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:123:9: warning: 'glFramebufferTexture2D' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+        glFramebufferTexture2D(GLenum(GL_FRAMEBUFFER), GLenum(GL_COLOR_ATTACHMENT0), GLenum(GL_TEXTURE_2D), slots[index].name, 0)
+        ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:124:9: warning: 'glViewport' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+        glViewport(0, 0, GLsizei(width), GLsizei(height))
+        ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:145:19: warning: 'CVOpenGLESTextureCacheCreateTextureFromImage' was deprecated in iOS 12.0: OpenGL/OpenGLES is no longer supported. Use Metal APIs instead. (Define COREVIDEO_SILENCE_GL_DEPRECATION to silence these warnings)
+            guard CVOpenGLESTextureCacheCreateTextureFromImage(
+                  ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:150:24: warning: 'CVOpenGLESTextureGetName' was deprecated in iOS 12.0: OpenGL/OpenGLES is no longer supported. Use Metal APIs instead. (Define COREVIDEO_SILENCE_GL_DEPRECATION to silence these warnings)
+            let name = CVOpenGLESTextureGetName(texture)
+                       ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:151:13: warning: 'glBindTexture' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+            glBindTexture(GLenum(GL_TEXTURE_2D), name)
+            ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:152:13: warning: 'glTexParameteri' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+            glTexParameteri(GLenum(GL_TEXTURE_2D), GLenum(GL_TEXTURE_MIN_FILTER), GLint(GL_LINEAR))
+            ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:153:13: warning: 'glTexParameteri' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+            glTexParameteri(GLenum(GL_TEXTURE_2D), GLenum(GL_TEXTURE_MAG_FILTER), GLint(GL_LINEAR))
+            ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:154:13: warning: 'glTexParameteri' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+            glTexParameteri(GLenum(GL_TEXTURE_2D), GLenum(GL_TEXTURE_WRAP_S), GLint(GL_CLAMP_TO_EDGE))
+            ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GLRenderTarget.swift:155:13: warning: 'glTexParameteri' was deprecated in iOS 12.0: OpenGLES API deprecated. (Define GLES_SILENCE_DEPRECATION to silence these warnings)
+            glTexParameteri(GLenum(GL_TEXTURE_2D), GLenum(GL_TEXTURE_WRAP_T), GLint(GL_CLAMP_TO_EDGE))
+            ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/LibretroCore.swift:182:45: warning: cannot explicitly specialize static method 'symbol'
+        retroGetSystemAVInfo = LibretroCore.symbol<@convention(c) (UnsafeMutableRawPointer) -> Void>(rtldDefault, prefix + "retro_get_system_av_info")
+                                            ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/LibretroCore.swift:199:25: note: 'symbol' declared here
+    private static func symbol<T>(_ handle: UnsafeMutableRawPointer?, _ name: String) -> T? {
+                        ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/LibretroCore.swift:183:38: warning: cannot explicitly specialize static method 'symbol'
+        retroLoadGame = LibretroCore.symbol<@convention(c) (UnsafeMutableRawPointer) -> Bool>(rtldDefault, prefix + "retro_load_game")
+                                     ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/LibretroCore.swift:199:25: note: 'symbol' declared here
+    private static func symbol<T>(_ handle: UnsafeMutableRawPointer?, _ name: String) -> T? {
+                        ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/LibretroCore.swift:195:39: warning: cannot explicitly specialize static method 'symbol'
+        retroGetRegion = LibretroCore.symbol<@convention(c) () -> UInt32>(rtldDefault, prefix + "retro_get_region")
+                                      ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/LibretroCore.swift:199:25: note: 'symbol' declared here
+    private static func symbol<T>(_ handle: UnsafeMutableRawPointer?, _ name: String) -> T? {
+                        ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Netplay/NetplayCoordinator.swift:309:38: warning: capture of 'session' with non-Sendable type 'GameSession' in a '@Sendable' closure
+                    if let failure = session.applyNetplayEnvelope(envelope) {
+                                     ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Engine/GameSession.swift:8:13: note: class 'GameSession' does not conform to the 'Sendable' protocol
+final class GameSession {
+            ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/SyncBridge.swift:364:14: warning: literal value is already handled by previous pattern; consider removing it
+             "downloadReleaseApk", "installReleaseApk", "openPsp", "openPspBackup",
+             ^~~~~~~~~~~~~~~~~~~~
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/SyncBridge.swift:288:14: note: first occurrence of identical literal pattern is here
+        case "downloadReleaseApk", "installReleaseApk":
+             ^~~~~~~~~~~~~~~~~~~~
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/SyncBridge.swift:364:36: warning: literal value is already handled by previous pattern; consider removing it
+             "downloadReleaseApk", "installReleaseApk", "openPsp", "openPspBackup",
+                                   ^~~~~~~~~~~~~~~~~~~
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/SyncBridge.swift:288:36: note: first occurrence of identical literal pattern is here
+        case "downloadReleaseApk", "installReleaseApk":
+                                   ^~~~~~~~~~~~~~~~~~~
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/SyncBridge.swift:366:14: warning: literal value is already handled by previous pattern; consider removing it
+             "syncArcadeCheats", "requestReleaseDownloadState", "markReleaseDownloadRead",
+             ^~~~~~~~~~~~~~~~~~
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/SyncBridge.swift:264:14: note: first occurrence of identical literal pattern is here
+        case "syncArcadeCheats":
+             ^~~~~~~~~~~~~~~~~~
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/ZipArchive.swift:42:20: warning: no calls to throwing functions occur within 'try' expression
+        let tail = try handle.readData(ofLength: tailLength)
+                   ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/ZipArchive.swift:60:25: warning: no calls to throwing functions occur within 'try' expression
+        let directory = try handle.readData(ofLength: size - directoryOffset)
+                        ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/ZipArchive.swift:97:22: warning: no calls to throwing functions occur within 'try' expression
+        let header = try handle.readData(ofLength: 30)
+                     ^
+/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Store/ZipArchive.swift:106:26: warning: no calls to throwing functions occur within 'try' expression
+        let compressed = try handle.readData(ofLength: entry.compressedSize)
+                         ^
+
+SwiftDriverJobDiscovery normal arm64 Compiling AacEncoder.swift, ArcadeApp.swift, ArcadeCheats.swift, ArcadeError.swift, AudioOutput.swift, BridgeRouter.swift, Capabilities.swift, CheatLibrary.swift, CoreRegistry.swift, CoverStore.swift, CrashLog.swift, DeviceProof.swift, DocumentPicker.swift, EngineHost.swift, GLRenderTarget.swift, GameScreen.swift, GameSession.swift, GameStore.swift, GamepadBridge.swift, H264Encoder.swift, ImportService.swift, LibretroCore.swift, ManifestVerifier.swift, MediaSchemeHandler.swift, MemberCenter.swift, MetalScreen.swift, NetplayCoordinator.swift, NetplayPanel.swift, NetplayService.swift, NetplayWire.swift, Paths.swift, PromptBridge.swift, PspStreamSession.swift, ReleaseUpdater.swift, RemoteCatalogService.swift, RemoteCatalogStore.swift, RemoteInstallService.swift, ResourceService.swift, RootView.swift, RtpSender.swift, SafariPresenter.swift, SaveStore.swift, SrtpContext.swift, StreamInvitation.swift, StreamScaler.swift, StreamStatusView.swift, StreamWire.swift, SyncBridge.swift, WebHost.swift, ZipArchive.swift (in target 'Arcade' from project 'Arcade')
+
+SwiftDriver\ Compilation\ Requirements Arcade normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Arcade -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk -target arm64-apple-ios17.0 -g -module-cache-path /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos -F /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos -c -num-threads 4 -Xcc -ivfsstatcache -Xcc /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/SDKStatCaches.noindex/iphoneos26.2-23C57-2dd23b4ebda140f7210d155ff1243552.sdkstatcache -output-file-map /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-generated-files.hmap -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-own-target-headers.hmap -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade-project-headers.hmap -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Cores/srtp/include -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade-Swift.h -import-objc-header /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/ZlibBridge.h -working-directory /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios -no-emit-module-separately-wmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/DerivedSources/Arcade-Swift.h /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade-Swift.h (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade-Swift.h -o /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/DerivedSources/Arcade-Swift.h
+
+Copy /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.swiftmodule/arm64-apple-ios.swiftmodule /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.swiftmodule (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.swiftmodule /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.swiftmodule/arm64-apple-ios.swiftmodule
+
+Copy /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.swiftmodule/arm64-apple-ios.abi.json /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.abi.json (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.abi.json /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.swiftmodule/arm64-apple-ios.abi.json
+
+Copy /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.swiftmodule/arm64-apple-ios.swiftdoc /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.swiftdoc (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.swiftdoc /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.swiftmodule/arm64-apple-ios.swiftdoc
+
+Copy /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.swiftsourceinfo (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.swiftsourceinfo /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo
+
+ScanDependencies /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/SrtpBridge.o /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/SrtpBridge.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    
+    Using response file: /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/SrtpBridge.o.scan -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/SDKStatCaches.noindex/iphoneos26.2-23C57-2dd23b4ebda140f7210d155ff1243552.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/SrtpBridge.d --serialize-diagnostics /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/SrtpBridge.dia -c /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/SrtpBridge.m -o /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/SrtpBridge.o
+
+PrecompileModule /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrcheck-E13J7I6HHQ1QG6MCS8CV6RQ9T.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrcheck-E13J7I6HHQ1QG6MCS8CV6RQ9T.scan
+
+PrecompileModule /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules/_AvailabilityInternal-3ZNCAM4DR8K3VKY0ZFG6ZOS5E.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules/_AvailabilityInternal-3ZNCAM4DR8K3VKY0ZFG6ZOS5E.scan
+
+PrecompileModule /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stddef-EDEQAAD5VQIPYGAPLDP451Z7L.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stddef-EDEQAAD5VQIPYGAPLDP451Z7L.scan
+
+PrecompileModule /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdarg-BF676JB7UNJQR7AVCRH88G1S6.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdarg-BF676JB7UNJQR7AVCRH88G1S6.scan
+
+PrecompileModule /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules/_DarwinFoundation1-68VYBIXWVFU2KOUXBNM8TKBER.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules/_DarwinFoundation1-68VYBIXWVFU2KOUXBNM8TKBER.scan
+
+PrecompileModule /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules/_DarwinFoundation2-CPVEI2WSSHQSOPKXL0V4QSNZH.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules/_DarwinFoundation2-CPVEI2WSSHQSOPKXL0V4QSNZH.scan
+
+PrecompileModule /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdint-5P1GLL0FK486LFPBETMWPNAQ4.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdint-5P1GLL0FK486LFPBETMWPNAQ4.scan
+
+CompileC /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/SrtpBridge.o /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/SrtpBridge.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    
+    Using response file: /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/SDKStatCaches.noindex/iphoneos26.2-23C57-2dd23b4ebda140f7210d155ff1243552.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/SrtpBridge.d --serialize-diagnostics /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/SrtpBridge.dia -c /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Bridge/SrtpBridge.m -o /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/SrtpBridge.o
+
+Ld /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app/Arcade normal (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0 -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk -Os -L/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos -F/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos -filelist /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade_dependency_info.dat -fobjc-arc -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.swiftmodule @/Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade-linker-args.resp -lsqlite3 -lz -framework Metal -framework MetalKit -framework AVFoundation -framework GameController /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios/Cores/srtp/libsrtp2.a -framework OpenGLES -framework CoreVideo -framework VideoToolbox -framework AudioToolbox -framework CoreMedia -framework Network -o /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app/Arcade
+
+ExtractAppIntentsMetadata (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name Arcade --sdk-root /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk --xcode-version 17C529 --platform-family iOS --deployment-target 17.0 --bundle-identifier org.childhood.arcade --output /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app --target-triple arm64-apple-ios17.0 --binary-file /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app/Arcade --dependency-file /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade_dependency_info.dat --stringsdata-file /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.SwiftFileList --metadata-file-list /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Objects-normal/arm64/Arcade.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-26 07:10:08.942 appintentsmetadataprocessor[16684:42557] Starting appintentsmetadataprocessor export
+2026-12-26 07:10:08.951 appintentsmetadataprocessor[16684:42557] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app/Arcade --scan-folder /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app/Frameworks --scan-folder /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app/PlugIns --scan-folder /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app/SystemExtensions --scan-folder /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app/Extensions --scan-folder /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk/System/Library/Frameworks/OpenGLES.framework --scan-folder /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk/System/Library/Frameworks/CoreVideo.framework --scan-folder /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk/System/Library/Frameworks/VideoToolbox.framework --scan-folder /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk/System/Library/Frameworks/AudioToolbox.framework --scan-folder /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk/System/Library/Frameworks/CoreMedia.framework --scan-folder /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk/System/Library/Frameworks/Network.framework --platform iphoneos --toolchain /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+GenerateDSYMFile /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app.dSYM /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app/Arcade (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app/Arcade -o /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app.dSYM
+
+AppIntentsSSUTraining (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app/Info.plist --temp-dir-path /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/ssu --bundle-id org.childhood.arcade --product-path /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app --extracted-metadata-path /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app/Metadata.appintents --metadata-file-list /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Intermediates.noindex/Arcade.build/Release-iphoneos/Arcade.build/Arcade.DependencyMetadataFileList --archive-ssu-assets
+2026-12-26 07:10:09.030 appintentsnltrainingprocessor[16692:42571] Parsing options for appintentsnltrainingprocessor
+2026-12-26 07:10:09.033 appintentsnltrainingprocessor[16692:42571] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    builtin-RegisterExecutionPolicyException /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app
+
+Validate /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    builtin-validationUtility /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app (in target 'Arcade' from project 'Arcade')
+    cd /Users/runner/work/arcade-ios-build/arcade-ios-build/source/ios
+    /usr/bin/touch -c /Users/runner/work/arcade-ios-build/arcade-ios-build/artifacts/ci/dd/Build/Products/Release-iphoneos/Arcade.app
+
+note: Run script build phase '检查共享资源' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'Arcade' from project 'Arcade')
+** BUILD SUCCEEDED **
+
+xcodebuild exit=0
+=== 打包核心动态库 ===
+ld: warning: -undefined dynamic_lookup is deprecated on iOS
+OK dylib fceumm.dylib 4.3M
+ld: warning: -undefined dynamic_lookup is deprecated on iOS
+OK dylib snes9x2005.dylib 716K
+ld: warning: -undefined dynamic_lookup is deprecated on iOS
+OK dylib snes9x2005plus.dylib 716K
+ld: warning: -undefined dynamic_lookup is deprecated on iOS
+OK dylib snes9x2005multitap.dylib 716K
+ld: warning: -undefined dynamic_lookup is deprecated on iOS
+OK dylib picodrive.dylib 1.9M
+ld: warning: -undefined dynamic_lookup is deprecated on iOS
+OK dylib mgba.dylib 2.8M
+ld: warning: -undefined dynamic_lookup is deprecated on iOS
+ld: warning: reducing alignment of section __DATA,__common from 0x8000 to 0x4000 because it exceeds segment maximum alignment
+OK dylib mednafen_wswan.dylib 1.0M
+ld: warning: -undefined dynamic_lookup is deprecated on iOS
+ld: warning: reducing alignment of section __DATA,__common from 0x8000 to 0x4000 because it exceeds segment maximum alignment
+OK dylib mednafen_pce_fast.dylib 3.7M
+ld: warning: -undefined dynamic_lookup is deprecated on iOS
+ld: warning: reducing alignment of section __DATA,__common from 0x8000 to 0x4000 because it exceeds segment maximum alignment
+OK dylib mednafen_ngp.dylib 280K
+ld: warning: -undefined dynamic_lookup is deprecated on iOS
+OK dylib mednafen_vb.dylib 184K
+ld: warning: -undefined dynamic_lookup is deprecated on iOS
+OK dylib handy.dylib 760K
+ld: warning: -undefined dynamic_lookup is deprecated on iOS
+OK dylib stella2023.dylib 1.4M
+ld: warning: -undefined dynamic_lookup is deprecated on iOS
+OK dylib prosystem.dylib 240K
+ld: warning: -undefined dynamic_lookup is deprecated on iOS
+ld: warning: reducing alignment of section __DATA,__common from 0x8000 to 0x4000 because it exceeds segment maximum alignment
+OK dylib fbneo.dylib  63M
+ld: warning: -undefined dynamic_lookup is deprecated on iOS
+ld: warning: reducing alignment of section __DATA,__common from 0x8000 to 0x4000 because it exceeds segment maximum alignment
+OK dylib pcsx_rearmed.dylib 1.4M
+ld: warning: -undefined dynamic_lookup is deprecated on iOS
+OK dylib ppsspp.dylib  19M
+total 207752
+-rwxr-xr-x  1 runner  staff    63M Dec 26 07:11 fbneo.dylib
+-rwxr-xr-x  1 runner  staff   4.3M Dec 26 07:10 fceumm.dylib
+-rwxr-xr-x  1 runner  staff   759K Dec 26 07:11 handy.dylib
+-rwxr-xr-x  1 runner  staff   280K Dec 26 07:11 mednafen_ngp.dylib
+-rwxr-xr-x  1 runner  staff   3.7M Dec 26 07:11 mednafen_pce_fast.dylib
+-rwxr-xr-x  1 runner  staff   181K Dec 26 07:11 mednafen_vb.dylib
+-rwxr-xr-x  1 runner  staff   1.0M Dec 26 07:11 mednafen_wswan.dylib
+-rwxr-xr-x  1 runner  staff   2.8M Dec 26 07:11 mgba.dylib
+-rwxr-xr-x  1 runner  staff   1.3M Dec 26 07:11 pcsx_rearmed.dylib
+-rwxr-xr-x  1 runner  staff   1.9M Dec 26 07:10 picodrive.dylib
+-rwxr-xr-x  1 runner  staff    19M Dec 26 07:11 ppsspp.dylib
+-rwxr-xr-x  1 runner  staff   237K Dec 26 07:11 prosystem.dylib
+-rwxr-xr-x  1 runner  staff   713K Dec 26 07:10 snes9x2005.dylib
+-rwxr-xr-x  1 runner  staff   713K Dec 26 07:10 snes9x2005multitap.dylib
+-rwxr-xr-x  1 runner  staff   713K Dec 26 07:10 snes9x2005plus.dylib
+-rwxr-xr-x  1 runner  staff   1.4M Dec 26 07:11 stella2023.dylib
+=== 打包 IPA ===
+-rw-r--r--  1 runner  staff    34M Dec 26 07:11 Arcade-unsigned.ipa
+4cded87b1f766ee1aebefef7add2d0fd1c503d0bd173cd8f527e7af764f7dd5f  Arcade-unsigned.ipa
+=== 完成 ===
