@@ -1,7 +1,0 @@
-{
-  "name": "childhood-arcade-build-protection",
-  "private": true,
-  "version": "1.0.0",
-  "engines": { "node": ">=18" },
-  "dependencies": { "terser": "5.44.1" }
-}
