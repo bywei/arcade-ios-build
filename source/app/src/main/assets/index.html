@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="cinema"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><meta name="theme-color" content="#07101c"><title>童年游戏厅</title>
+<style>
+html,body{margin:0;background:#f4ebd8}
+#startup-screen{position:fixed;top:0;right:0;bottom:0;left:0;z-index:1000;background:#f4ebd8;color:#8e1835;font:18px/1.5 "Microsoft YaHei",sans-serif;font-size:2.4vh}
+#startup-brand{position:absolute;top:4vh;left:4vw;letter-spacing:.15em;color:#756454}
+#startup-brand span{display:block;font: .5em/1.5 Arial,sans-serif;letter-spacing:.3em;color:#998674}
+#startup-content{position:absolute;top:18vh;bottom:32vh;left:6vw;right:6vw;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+#startup-screen svg{flex-shrink:0;width:22vh;height:17vh;fill:none;stroke:none}
+#startup-screen h1{font-size:2em;line-height:1.3;margin:3vh 0 0;font-weight:700;white-space:normal}
+#startup-screen .startup-tagline{flex-shrink:0;font-size:.85em;line-height:1.5;margin:1.4vh 0 0;color:#998674}
+#startup-retry{position:absolute;top:3.5vh;right:4vw;font:inherit;font-size:.9em;color:#756b60;background:transparent;border:2px solid #b5aa9c;border-radius:.6em;padding:.45em .85em}
+#startup-retry:hover,#startup-retry:focus{background:transparent;color:#8e1835;border-color:#8e1835;outline:2px solid #8e1835;outline-offset:5px}
+#startup-bottom{position:absolute;left:6vw;right:6vw;bottom:5vh}
+#startup-caption{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:1.8vh}
+#startup-caption strong{font-size:1em;font-weight:400}
+#startup-elapsed{font-size:.75em;color:#8c7965;white-space:nowrap;margin-left:1em}
+#startup-progress{height:6px;background:#dfd0bb;border-radius:3px;overflow:hidden}
+#startup-progress span{display:block;width:0;height:100%;background:#8e1835;border-radius:3px;transition:width .2s}
+#startup-screen #startup-message{margin:1.7vh 0 0;font-size:.78em;color:#786450;line-height:1.5;white-space:normal;word-break:break-all;overflow-wrap:anywhere;max-width:100%}
+#startup-screen .startup-hint{margin:1vh 0 0;font-size:.65em;color:#998674;line-height:1.5}
+@media(max-height:420px){#startup-screen{font-size:12px}#startup-content{top:20vh;bottom:35vh}}
+@media(max-aspect-ratio:3/4){#startup-screen{font-size:16px}#startup-brand{max-width:40%;font-size:.8em}#startup-retry{font-size:.8em}#startup-content{top:22vh;bottom:34vh}#startup-screen h1{font-size:1.7em}}
+@media(prefers-reduced-motion:reduce){#startup-progress span{transition:none}}
+</style>
+<script id="startup-controller">
+(function(){
+ var styled=false,rendered=false,finished=false,closing=false,blocked=false,loaded=0,started=Date.now(),statusMessage='',lastProgress=0;
+ var lastChange=Date.now(),lastTick=Date.now(),issues=[],failed=[],retried=false,stalled=false;
+ try{retried=sessionStorage.getItem('arcade.boot.retry')==='1';var previous=sessionStorage.getItem('arcade.boot.issue');if(previous)issues.push(previous);}catch(ignore){}
+ function nativeProgress(progress,message,retry){try{if(window.NativeArcade&&window.NativeArcade.startupProgress)window.NativeArcade.startupProgress(progress,message,!!retry);}catch(ignore){}}
+ function nativeLog(value){try{if(window.NativeArcade&&window.NativeArcade.startupLog)window.NativeArcade.startupLog(String(value));}catch(ignore){}}
+ function seconds(){return Math.floor((Date.now()-started)/1000);}
+ function baseName(url){var text=String(url||'').split('?')[0].split('#')[0];var parts=text.split('/');return parts[parts.length-1]||text;}
+ function record(kind,detail){var line=kind+'：'+(detail||'未知');issues.push(line);if(issues.length>4)issues.shift();try{sessionStorage.setItem('arcade.boot.issue',issues.join(' | '));}catch(ignore){}nativeLog(line);}
+ function issueText(){return issues.slice(-3).join('；');}
+ function fail(message){record('启动失败',message);blocked=true;var text=document.getElementById('startup-message');if(text)text.textContent='启动失败：'+message;nativeProgress(lastProgress,'启动失败：'+message,true);}
+ function scriptCount(){return document.querySelectorAll('script[defer][src]').length;}
+ function stage(){var total=scriptCount();if(loaded<total)return '正在准备游戏厅组件（'+loaded+' / '+total+'）…';if(!styled)return '正在准备界面样式…';if(!rendered)return '正在读取游戏列表与本地设置…';return '准备就绪，正在进入游戏厅…';}
+ function update(){
+  var now=Date.now(),gap=now-lastTick;if(gap>4000){lastChange=now;nativeLog('主线程阻塞 '+(gap/1000).toFixed(1)+' 秒');}lastTick=now;
+  var elapsed=document.getElementById('startup-elapsed'),meter=document.getElementById('startup-progress'),bar=document.getElementById('startup-bar'),text=document.getElementById('startup-message'),total=scriptCount();
+  if(elapsed)elapsed.textContent='已用时 '+seconds()+' 秒';
+  var progress=Math.round((loaded+(styled?1:0)+(rendered?1:0))*100/(total+2));
+  if(progress!==lastProgress){lastProgress=progress;lastChange=now;}
+  if(meter)meter.setAttribute('aria-valuenow',Math.min(100,progress));if(bar)bar.style.width=Math.min(100,progress)+'%';
+  var idle=now-lastChange,message;
+  if(blocked)message='启动未完成：'+(issueText()||'组件加载失败');
+  else if(stalled)message='启动仍未完成（已等待 '+seconds()+' 秒）：'+(issueText()||stage());
+  else if(idle>18000)message='加载时间较长：'+stage()+'（已等待 '+Math.floor(idle/1000)+' 秒），可继续等待或重新加载。';
+  else message=statusMessage||stage();
+  if(text)text.textContent=message;
+  if(!finished)nativeProgress(Math.min(100,progress),message,blocked||stalled);
+  if(finished||blocked)return;
+  if(!retried&&idle>75000){retried=true;stalled=true;try{sessionStorage.setItem('arcade.boot.retry','1');}catch(ignore){}nativeLog('启动停滞 '+seconds()+' 秒，自动重新加载');if(text)text.textContent='启动似乎停住了，正在自动重新加载…';location.reload();return;}
+  if(idle>75000)stalled=true;
+ }
+ function retry(message){var text=document.getElementById('startup-message'),button=document.getElementById('startup-retry');if(text)text.textContent=message;nativeProgress(lastProgress,message,true);if(button)button.focus();}
+ var clock=setInterval(update,1000);
+ function guard(event){if(!finished){event.stopImmediatePropagation();if(!event.target||event.target.id!=='startup-retry')event.preventDefault();}}
+ document.addEventListener('keydown',guard,true);document.addEventListener('keyup',guard,true);
+ function finish(){
+  if(!styled||!rendered||blocked||finished||closing)return;closing=true;
+  requestAnimationFrame(function(){requestAnimationFrame(function(){
+   if(blocked)return;finished=true;clearInterval(clock);
+   nativeLog('进入游戏厅，用时 '+seconds()+' 秒');
+   try{sessionStorage.removeItem('arcade.boot.retry');sessionStorage.removeItem('arcade.boot.issue');}catch(ignore){}
+   var screen=document.getElementById('startup-screen'),refocus=screen&&screen.contains(document.activeElement);if(screen)screen.parentNode.removeChild(screen);
+   if(refocus){var target=document.querySelector('#app [data-action="detail"]')||document.querySelector('#app button:not(:disabled)');if(target)target.focus();}
+   document.removeEventListener('keydown',guard,true);document.removeEventListener('keyup',guard,true);
+   try{if(window.NativeArcade&&window.NativeArcade.startupReady)window.NativeArcade.startupReady();}catch(ignore){}
+  });});
+ }
+ window.ArcadeStartup={status:function(message){statusMessage=message;lastChange=Date.now();update();},assetReady:function(){loaded++;lastChange=Date.now();update();},assetFail:function(element){var name=baseName(element&&(element.src||element.href)||'');failed.push(name||'未知资源');record('组件加载失败',(name||'未知资源')+'未取到');loaded++;lastChange=Date.now();update();},fail:fail,stylesReady:function(){styled=true;lastChange=Date.now();update();finish();},ready:function(){rendered=true;lastChange=Date.now();update();finish();}};
+ window.addEventListener('error',function(event){
+  if(finished)return;
+  var target=event.target,resource=!!(target&&target!==window&&/^(SCRIPT|LINK)$/.test(target.tagName));
+  if(!resource&&target!==window)return;
+  var source=resource?(target.src||target.href||''):(event.filename||''),name=baseName(source);
+  if(resource)record('组件加载失败',(name||'未知资源')+'（'+(seconds()+' 秒')+'）');
+  else record('启动脚本异常',(name?name+(event.lineno?':'+event.lineno:'')+' ':'')+(event.message||'脚本异常')+'（'+seconds()+' 秒）');
+  lastChange=Date.now();
+  if(resource&&/^(app\.js|style\.css)$/.test(name)){blocked=true;retry('启动未完成：'+issues[issues.length-1]);return;}
+  update();
+ },true);
+}());
+</script>
+<link rel="stylesheet" href="style.css?v=3.2.0-focus4&r=3" media="print" onload="this.media='all';ArcadeStartup.stylesReady()"><link rel="stylesheet" href="cinema-theme.css?v=2.0.10-focus3&r=3" media="print" onload="this.media='all'"><link rel="stylesheet" href="netplay-lobby.css?v=3.2.1-account-keyboard&r=2" media="print" onload="this.media='all'"></head>
+<body><section id="startup-screen" role="status" aria-live="polite" aria-busy="true"><div id="startup-brand">童年游戏厅<span>CHILDHOOD ARCADE</span></div><button id="startup-retry" onclick="location.reload()">重新加载</button><div id="startup-content"><svg viewBox="193 171 638 682" aria-hidden="true">
+
+<path d="M332 174 L692 174 Q738 174 744 218 L780 506 Q782 524 792 544 L824 612 Q832 630 824 650 L780 748 L756 822 Q748 850 720 850 L304 850 Q276 850 268 822 L244 748 L200 650 Q192 630 200 612 L232 544 Q242 524 244 506 L280 218 Q286 174 332 174 Z" fill="#F6C445"/>
+<rect x="368" y="210" width="288" height="18" rx="9" fill="#FFF3D9"/>
+<rect x="296" y="262" width="432" height="254" rx="30" fill="#781D38"/>
+<rect x="314" y="280" width="396" height="218" rx="18" fill="#FFF3D9"/>
+<rect x="412" y="334" width="36" height="36" rx="2" fill="#781D38"/>
+<rect x="576" y="334" width="36" height="36" rx="2" fill="#781D38"/>
+<path d="M430 404 L466 404 L466 428 L558 428 L558 404 L594 404 L594 440 L570 440 L570 464 L454 464 L454 440 L430 440 Z" fill="#781D38"/>
+<path d="M250 550 L774 550 L808 622 Q812 636 798 642 L226 642 Q212 636 216 622 Z" fill="#FFF3D9"/>
+<rect x="350" y="570" width="16" height="42" rx="8" fill="#781D38"/>
+<circle cx="358" cy="566" r="24" fill="#781D38"/>
+<rect x="324" y="608" width="68" height="12" rx="6" fill="#781D38"/>
+<circle cx="582" cy="596" r="24" fill="#781D38"/>
+<circle cx="658" cy="584" r="24" fill="#781D38"/>
+<rect x="466" y="702" width="92" height="80" rx="14" fill="#781D38"/>
+<rect x="486" y="724" width="52" height="12" rx="4" fill="#FFF3D9"/>
+<rect x="490" y="751" width="44" height="11" rx="4" fill="#F6C445"/>
+<rect x="330" y="814" width="364" height="18" rx="9" fill="#781D38"/>
+</svg><h1>让经典重启，让快乐继续</h1><p class="startup-tagline">空正 · 专注软件定制开发</p></div><div id="startup-bottom"><div id="startup-caption"><strong>正在进入游戏厅…</strong><span id="startup-elapsed">已用时 0 秒</span></div><div id="startup-progress" role="progressbar" aria-label="游戏厅启动进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="startup-bar"></span></div><p id="startup-message">正在准备游戏厅组件…</p><p class="startup-hint">首页准备完成后自动进入，首次启动可能稍慢。</p></div></section><script>document.getElementById('startup-retry').focus();</script><div id="app"></div><section id="play-screen" aria-label="游戏画面" style="display:none"><canvas id="screen" width="256" height="240"></canvas><button id="netplay-voice" class="play-pause play-voice" style="display:none" aria-label="联机语音">开启语音</button><button id="pause-button" class="play-pause" aria-label="暂停游戏">暂停 · Esc / 返回</button></section><div id="overlay"></div><div id="toast" role="status" aria-live="polite"></div><input id="import-files" type="file" accept=".nes,.gb,.gbc,.ws,.wsc,.pce,.gba,.md,.gen,.smd,.bin,.sfc,.smc,.rom,.zip" multiple hidden><input id="restore-file" type="file" accept=".arcadebak,.json,application/json,application/octet-stream" multiple hidden><input id="restore-directory" type="file" webkitdirectory multiple hidden><script defer src="vendor/polyfills.min.js" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="vendor/jsnes.min.js" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="catalog.js" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="library.js?v=0.7.1-cartridges&r=3" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="input-model.js?v=2.0.5-cinema-default&r=2" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="engine.js" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="multi-engine.js?v=cartridges1&r=2" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="native-nes.js?v=cartridges1&r=2" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="controller-settings.js?v=2.0.5-combo1&r=2" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="keyboard-settings.js?v=0.5.3&r=2" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="online-resources.js?v=0.4.0&r=3" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="game-store.js?v=1.1.0&r=2" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="screen-controls.js?v=2-cartridges&r=2" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="diagnostics.js?v=20261214-signed-resources" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="cheat-codes.js?v=1&r=2" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="vendor/pako.min.js" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="netplay-snapshot.js" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="netplay-client.js" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="netplay-engine.js" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="netplay-voice.js" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="device-proof.js" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="netplay-session.js?v=2.0.7-tvfit1&r=2" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="vendor/qrcode.js" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="netplay-billing.js?v=2.0.7-tvfit1&r=2" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="netplay-social.js" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="netplay-wechat.js?v=login-layout1&r=2" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="resource-auth.js?v=3.2.1-account-keyboard&r=2" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="netplay-ui.js?v=3.2.1-account-keyboard&r=2" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="lan-remote.js" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="remote-catalog.js?v=2.0.5-remote7&r=3" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="paged-library.js?v=2.0.6-filter1&r=2" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="remote-library.js?v=2.0.5-prefetch1&r=2" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="custom-covers.js?v=2&r=2" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="save-sync.js?v=3.2.0-cloud1&r=3" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script><script defer src="app.js?v=3.2.1-account-keyboard&r=5" onload="ArcadeStartup.assetReady()" onerror="ArcadeStartup.assetFail(this)"></script></body></html>

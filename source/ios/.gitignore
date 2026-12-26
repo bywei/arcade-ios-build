@@ -1,0 +1,13 @@
+# XcodeGen 生成物
+Arcade.xcodeproj/
+*.xcworkspace/
+
+# 构建产物
+build/
+DerivedData/
+*.xcarchive
+*.ipa
+xcuserdata/
+
+# 构建时从共享 assets 拷入，不入库
+Resources/web/

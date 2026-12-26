@@ -1,0 +1,107 @@
+name: iOS Build
+
+on:
+  workflow_dispatch:
+    inputs:
+      cores:
+        description: '核心 JSON 数组'
+        required: false
+        default: '["nes","snes","snes_plus","snes_multitap","md","wsc","pce","ngp","vb","lynx","a2600","a7800","arcade","ps1","gba","psp"]'
+      runner:
+        description: 'runner 标签'
+        required: false
+        default: 'macos-15-intel'
+  push:
+    branches: [master]
+    paths:
+      - "source/ios/**"
+      - "source/app/src/main/assets/**"
+      - "source/scripts/**"
+
+permissions:
+  contents: write
+
+jobs:
+  cores:
+    runs-on: ${{ inputs.runner || 'macos-15-intel' }}
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        core: ${{ fromJSON(inputs.cores || '["nes","snes","snes_plus","snes_multitap","md","wsc","pce","ngp","vb","lynx","a2600","a7800","arcade","ps1","gba","psp"]') }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build core ${{ matrix.core }}
+        run: bash source/scripts/ci/core_build.sh ${{ matrix.core }} || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: core-${{ matrix.core }}
+          path: |
+            artifacts/cores/*.a
+            artifacts/cores/*.log
+          if-no-files-found: warn
+
+  srtp:
+    runs-on: ${{ inputs.runner || 'macos-15-intel' }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build libsrtp
+        run: bash source/scripts/ci/srtp_build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: libsrtp
+          path: |
+            artifacts/srtp/libsrtp2.a
+            artifacts/srtp/include/**
+            artifacts/srtp/build.log
+          if-no-files-found: error
+
+  build:
+    needs: [cores, srtp]
+    runs-on: ${{ inputs.runner || 'macos-15-intel' }}
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      LOG_FILE: ${{ github.workspace }}/artifacts/ci/xcodebuild.log
+    steps:
+      - uses: actions/checkout@v4
+      - name: 收集核心静态库
+        uses: actions/download-artifact@v4
+        with:
+          pattern: core-*
+          path: ${{ github.workspace }}/artifacts/downloaded
+          merge-multiple: true
+      - name: 收集 libsrtp
+        uses: actions/download-artifact@v4
+        with:
+          name: libsrtp
+          path: ${{ github.workspace }}/source/ios/Cores/srtp
+      - name: 放入工程并生成链接参数
+        run: |
+          set -e
+          mkdir -p source/ios/Cores
+          find artifacts/downloaded -name '*.a' -exec cp {} source/ios/Cores/ \;
+          ls -lh source/ios/Cores/*.a || echo "没有可用核心"
+          ls -lh source/ios/Cores/srtp/libsrtp2.a || echo "缺少 libsrtp"
+          python3 source/scripts/ios-cores.py --sync
+          cat source/ios/Cores/LinkerFlags.xcconfig
+      - name: Build unsigned IPA
+        run: bash source/scripts/ci/ios_build.sh
+      - name: Report to ci-logs
+        if: always()
+        run: bash source/scripts/ci/ci_report.sh
+      - name: Upload IPA
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: arcade-unsigned-${{ github.run_number }}
+          path: ${{ github.workspace }}/artifacts/ci/pkg/Arcade-unsigned.ipa
+          if-no-files-found: error
+      - name: Upload log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log-${{ github.run_number }}
+          path: ${{ github.workspace }}/artifacts/ci/xcodebuild.log
+          if-no-files-found: ignore

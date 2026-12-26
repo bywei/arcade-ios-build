@@ -1,0 +1,77 @@
+name: iOS 核心静态库
+
+# 用途：逐个把 libretro 核心编成 iOS 真机 arm64 静态库（.a），下载后放进 source/ios/Cores/，
+# 再跑 source/scripts/ios-cores.py --sync 写入链接参数。
+# 不同核心的 make 目标不完全一致，platform 与额外参数做成可覆盖的输入，避免猜错。
+
+on:
+  workflow_dispatch:
+    inputs:
+      repo:
+        description: "核心仓库（owner/name）"
+        required: true
+      ref:
+        description: "分支 / tag / commit"
+        required: false
+        default: "master"
+      platform:
+        description: "libretro make 平台名"
+        required: false
+        default: "ios-arm64"
+      makefile:
+        description: "Makefile 名称"
+        required: false
+        default: "Makefile.libretro"
+      extra_args:
+        description: "额外 make 参数（可留空，例如 HAVE_OPENGL=0）"
+        required: false
+        default: ""
+
+jobs:
+  core:
+    runs-on: macos-14
+    timeout-minutes: 60
+    steps:
+      - name: 选择最新 Xcode
+        run: |
+          set -e
+          XCODE=$(ls -d /Applications/Xcode*.app | sort -V | tail -1)
+          sudo xcode-select -s "$XCODE"
+          xcodebuild -version
+
+      - name: 拉取核心源码
+        run: |
+          set -e
+          git clone --depth 1 --branch "${{ inputs.ref }}" "https://github.com/${{ inputs.repo }}.git" core
+          cd core && git log -1 --oneline
+
+      - name: 编译
+        working-directory: core
+        run: |
+          set -o pipefail
+          make -f "${{ inputs.makefile }}" platform="${{ inputs.platform }}" -j"$(sysctl -n hw.ncpu)" \
+            ${{ inputs.extra_args }} 2>&1 | tee build.log | tail -150
+
+      - name: 收集产物
+        run: |
+          set -e
+          mkdir -p out
+          find core -maxdepth 2 -name "*.a" -print
+          find core -maxdepth 2 -name "*.a" -exec cp {} out/ \;
+          test -n "$(ls -A out)" || { echo "没有产出 .a，检查 make 平台参数"; exit 1; }
+          ls -lh out
+
+      - name: 上传静态库
+        uses: actions/upload-artifact@v4
+        with:
+          name: core-${{ github.run_id }}
+          path: out/*.a
+          if-no-files-found: error
+
+      - name: 失败时保留日志
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: core-build-log-${{ github.run_id }}
+          path: core/build.log
+          if-no-files-found: ignore

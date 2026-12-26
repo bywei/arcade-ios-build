@@ -1,0 +1,33 @@
+name: Core One
+
+on:
+  workflow_dispatch:
+    inputs:
+      cores:
+        description: '核心 id 的 JSON 数组，例如 ["md","arcade"]'
+        required: true
+        default: '["md"]'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        core: ${{ fromJSON(inputs.cores) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build ${{ matrix.core }}
+        run: bash source/scripts/ci/core_build.sh ${{ matrix.core }} || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: one-${{ matrix.core }}
+          path: |
+            artifacts/cores/*.a
+            artifacts/cores/*.log
+            artifacts/cores/*.nm
+          if-no-files-found: warn

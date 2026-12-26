@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "kind": "game-catalog",
+  "games": [
+    {
+      "id": "remote-7b7d6af8c16b24adf4c71a923481aba1fff2b7dca782f821fd5187bd7c562bd1",
+      "title": "10-Yard Fight (美版)",
+      "system": "nes",
+      "path": "roms/nes/7b7d6af8c16b24adf4c71a923481aba1fff2b7dca782f821fd5187bd7c562bd1.nes",
+      "hash": "7b7d6af8c16b24adf4c71a923481aba1fff2b7dca782f821fd5187bd7c562bd1",
+      "bytes": 40976,
+      "version": "美版",
+      "players": "2 人游戏",
+      "aliases": "10-Yard Fight (USA)",
+      "installUrl": "https://childhood.kugent.com/games/remote/roms/7b7d6af8c16b24adf4c71a923481aba1fff2b7dca782f821fd5187bd7c562bd1-5297a7bd1832d93a8387459e5b9087aaf33f3a9197c07afa545d3a05348fc34e.zip",
+      "installBytes": 41993,
+      "installSha256": "5297a7bd1832d93a8387459e5b9087aaf33f3a9197c07afa545d3a05348fc34e"
+    },
+    {
+      "id": "remote-2c93401809309984ce22873cdc2c58dc8c0bce607d6cd277cf05ea5c27676628",
+      "title": "1942 (改版, 中文版)",
+      "system": "nes",
+      "path": "roms/nes/2c93401809309984ce22873cdc2c58dc8c0bce607d6cd277cf05ea5c27676628.nes",
+      "hash": "2c93401809309984ce22873cdc2c58dc8c0bce607d6cd277cf05ea5c27676628",
+      "bytes": 81936,
+      "version": "改版, 中文版",
+      "players": "2 人游戏",
+      "aliases": "1942 (Hack, Chinese)",
+      "installUrl": "https://childhood.kugent.com/games/remote/roms/2c93401809309984ce22873cdc2c58dc8c0bce607d6cd277cf05ea5c27676628-1352ee440bb4ae66b0c4ee85c616176e2a65ea81f74dafde615654653b2097cc.zip",
+      "installBytes": 108951,
+      "installSha256": "1352ee440bb4ae66b0c4ee85c616176e2a65ea81f74dafde615654653b2097cc"
+    }
+  ]
+}

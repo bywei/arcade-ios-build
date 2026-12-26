@@ -1,0 +1,35 @@
+name: iOS Cores
+
+on:
+  workflow_dispatch:
+    inputs:
+      cores:
+        description: "逗号分隔的核心 id，留空表示全部"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  cores:
+    runs-on: macos-15
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        core: [nes, snes, snes_plus, snes_multitap, md, gba, wsc, pce, ngp, vb, lynx, a2600, a7800, arcade, ps1, psp]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build ${{ matrix.core }}
+        run: bash source/scripts/ci/core_build.sh ${{ matrix.core }} || true
+      - name: Upload ${{ matrix.core }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: core-${{ matrix.core }}
+          path: |
+            artifacts/cores/*.a
+            artifacts/cores/*.log
+          if-no-files-found: warn
+
+

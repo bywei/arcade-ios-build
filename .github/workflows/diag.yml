@@ -1,0 +1,20 @@
+name: Diag
+on:
+  workflow_dispatch:
+jobs:
+  latest:
+    runs-on: macos-latest
+    steps:
+      - run: echo ok && sw_vers
+  v15:
+    runs-on: macos-15
+    steps:
+      - run: echo ok && sw_vers
+  v14:
+    runs-on: macos-14
+    steps:
+      - run: echo ok && sw_vers
+  v13:
+    runs-on: macos-13
+    steps:
+      - run: echo ok && sw_vers

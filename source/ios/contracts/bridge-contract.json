@@ -1,0 +1,264 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-24",
+  "notes": "iOS 桥接口契约。JS 侧与服务端共用同一套方法名与错误码；新增方法先改本文件，再改 BridgeRouter 与契约测试。",
+  "errorCodes": [
+    "UNSUPPORTED_PLATFORM",
+    "FILE_ACCESS_REVOKED",
+    "NO_SPACE",
+    "CORE_UNAVAILABLE",
+    "SAVE_INCOMPATIBLE",
+    "CANCELLED",
+    "INVALID_ARGUMENT",
+    "NOT_FOUND",
+    "INTERNAL"
+  ],
+  "envelope": {
+    "request": ["requestId", "method", "payload", "sessionId"],
+    "reply": ["requestId", "ok", "result", "error"],
+    "event": ["requestId", "type", "stage", "value", "message"]
+  },
+  "methods": [
+    {
+      "name": "platform.bootstrap",
+      "group": "startup",
+      "stage": "M0",
+      "async": false,
+      "params": {},
+      "result": {
+        "capabilities": "object",
+        "paths": "object",
+        "theme": "object",
+        "version": "object"
+      }
+    },
+    {
+      "name": "diagnostics.snapshot",
+      "group": "startup",
+      "stage": "M0",
+      "async": false,
+      "params": {},
+      "result": { "device": "object", "storage": "object", "signing": "object", "logs": "array" }
+    },
+    {
+      "name": "library.query",
+      "group": "library",
+      "stage": "M1",
+      "async": false,
+      "params": { "filter": "string", "search": "string", "platform": "string", "offset": "number", "limit": "number" },
+      "result": { "total": "number", "items": "array" }
+    },
+    {
+      "name": "library.getItem",
+      "group": "library",
+      "stage": "M1",
+      "async": false,
+      "params": { "id": "string" },
+      "result": { "item": "object" }
+    },
+    {
+      "name": "import.pick",
+      "group": "import",
+      "stage": "M1",
+      "async": true,
+      "params": { "multiple": "boolean" },
+      "result": { "files": "array" }
+    },
+    {
+      "name": "import.start",
+      "group": "import",
+      "stage": "M1",
+      "async": true,
+      "longTask": true,
+      "params": { "path": "string", "bookmark": "string" },
+      "result": { "game": "object" }
+    },
+    {
+      "name": "import.cancel",
+      "group": "import",
+      "stage": "M1",
+      "async": false,
+      "params": { "taskId": "string" },
+      "result": { "cancelled": "boolean" }
+    },
+    {
+      "name": "game.start",
+      "group": "session",
+      "stage": "M2",
+      "async": true,
+      "params": { "id": "string", "slot": "number" },
+      "result": { "sessionId": "string", "core": "string" }
+    },
+    {
+      "name": "game.pause",
+      "group": "session",
+      "stage": "M2",
+      "async": false,
+      "params": { "sessionId": "string" },
+      "result": { "paused": "boolean" }
+    },
+    {
+      "name": "game.resume",
+      "group": "session",
+      "stage": "M2",
+      "async": false,
+      "params": { "sessionId": "string" },
+      "result": { "paused": "boolean" }
+    },
+    {
+      "name": "game.close",
+      "group": "session",
+      "stage": "M2",
+      "async": true,
+      "params": { "sessionId": "string", "save": "boolean" },
+      "result": { "closed": "boolean" }
+    },
+    {
+      "name": "save.list",
+      "group": "save",
+      "stage": "M1",
+      "async": false,
+      "params": { "gameId": "string" },
+      "result": { "slots": "array" }
+    },
+    {
+      "name": "save.create",
+      "group": "save",
+      "stage": "M2",
+      "async": true,
+      "params": { "gameId": "string", "slot": "number", "label": "string" },
+      "result": { "slot": "object" }
+    },
+    {
+      "name": "save.restore",
+      "group": "save",
+      "stage": "M2",
+      "async": true,
+      "params": { "gameId": "string", "slot": "number" },
+      "result": { "restored": "boolean" }
+    },
+    {
+      "name": "backup.export",
+      "group": "save",
+      "stage": "M1",
+      "async": true,
+      "longTask": true,
+      "params": { "gameId": "string" },
+      "result": { "path": "string", "bytes": "number" }
+    },
+    {
+      "name": "backup.import",
+      "group": "save",
+      "stage": "M1",
+      "async": true,
+      "longTask": true,
+      "params": { "path": "string" },
+      "result": { "restored": "number" }
+    },
+    {
+      "name": "input.configure",
+      "group": "input",
+      "stage": "M2",
+      "async": false,
+      "params": { "layout": "object" },
+      "result": { "applied": "boolean" }
+    },
+    {
+      "name": "cheat.list",
+      "group": "cheat",
+      "stage": "M3",
+      "async": false,
+      "params": { "gameId": "string" },
+      "result": { "entries": "array" }
+    },
+    {
+      "name": "cheat.toggle",
+      "group": "cheat",
+      "stage": "M3",
+      "async": false,
+      "params": { "gameId": "string", "code": "string", "enabled": "boolean" },
+      "result": { "enabled": "boolean" }
+    },
+    {
+      "name": "resource.plan",
+      "group": "resource",
+      "stage": "M5",
+      "async": true,
+      "params": { "gameId": "string" },
+      "result": { "plan": "object" }
+    },
+    {
+      "name": "resource.download",
+      "group": "resource",
+      "stage": "M5",
+      "async": true,
+      "longTask": true,
+      "params": { "gameId": "string", "ticket": "string" },
+      "result": { "installed": "boolean" }
+    },
+    {
+      "name": "resource.cancel",
+      "group": "resource",
+      "stage": "M5",
+      "async": false,
+      "params": { "taskId": "string" },
+      "result": { "cancelled": "boolean" }
+    },
+    {
+      "name": "account.status",
+      "group": "account",
+      "stage": "M5",
+      "async": false,
+      "params": {},
+      "result": { "signedIn": "boolean", "member": "object" }
+    },
+    {
+      "name": "cloud.save",
+      "group": "account",
+      "stage": "M5",
+      "async": true,
+      "params": { "gameId": "string", "slot": "number" },
+      "result": { "uploaded": "boolean" }
+    },
+    {
+      "name": "cloud.restore",
+      "group": "account",
+      "stage": "M5",
+      "async": true,
+      "params": { "gameId": "string", "slot": "number" },
+      "result": { "restored": "boolean" }
+    },
+    {
+      "name": "netplay.host",
+      "group": "netplay",
+      "stage": "M7",
+      "async": true,
+      "params": { "gameId": "string", "players": "number" },
+      "result": { "room": "object" }
+    },
+    {
+      "name": "netplay.join",
+      "group": "netplay",
+      "stage": "M7",
+      "async": true,
+      "params": { "room": "string" },
+      "result": { "joined": "boolean" }
+    },
+    {
+      "name": "netplay.leave",
+      "group": "netplay",
+      "stage": "M7",
+      "async": false,
+      "params": {},
+      "result": { "left": "boolean" }
+    },
+    {
+      "name": "pad.connect",
+      "group": "netplay",
+      "stage": "M7",
+      "async": true,
+      "params": { "host": "string", "code": "string" },
+      "result": { "connected": "boolean" }
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+name: Arcade
+options:
+  bundleIdPrefix: org.childhood
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    CLANG_CXX_LANGUAGE_STANDARD: "c++17"
+    GCC_C_LANGUAGE_STANDARD: gnu17
+    ENABLE_BITCODE: NO
+    ONLY_ACTIVE_ARCH: NO
+
+targets:
+  Arcade:
+    type: application
+    platform: iOS
+    sources:
+      - path: App
+      - path: Bridge
+      - path: Store
+      - path: Engine
+      - path: Netplay
+      - path: Stream
+        optional: true
+      - path: Resources/web
+        type: folder
+        buildPhase: resources
+      - path: Bridge/NativeArcade.js
+        buildPhase: resources
+      - path: Cores
+        optional: true
+        excludes:
+          - "*.a"
+          - "**/*.a"
+          - "**/*.xcconfig"
+          - "srtp/**"
+    dependencies:
+      - sdk: OpenGLES.framework
+      - sdk: CoreVideo.framework
+      - sdk: VideoToolbox.framework
+      - sdk: AudioToolbox.framework
+      - sdk: CoreMedia.framework
+      - sdk: Network.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.childhood.arcade
+        PRODUCT_NAME: Arcade
+        INFOPLIST_FILE: Resources/Info.plist
+        SWIFT_OBJC_BRIDGING_HEADER: Bridge/ZlibBridge.h
+        MARKETING_VERSION: "3.2.4"
+        CURRENT_PROJECT_VERSION: "1"
+        OTHER_LDFLAGS: "$(inherited)"
+        SWIFT_STRICT_CONCURRENCY: minimal
+        GENERATE_INFOPLIST_FILE: NO
+        ASSETCATALOG_COMPILER_GENERATE_ASSET_SYMBOLS: NO
+    configFiles:
+      Debug: Cores/LinkerFlags.xcconfig
+      Release: Cores/LinkerFlags.xcconfig
+    preBuildScripts:
+      - name: 检查共享资源
+        script: |
+          if [ ! -f "${SRCROOT}/Resources/web/index.html" ]; then
+            echo "error: Resources/web 为空，请先运行 source/scripts/build-ios.py --prepare-only"
+            exit 1
+          fi
+        basedOnDependencyAnalysis: false
+
+  ArcadeTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: Tests
+        optional: true
+    dependencies:
+      - target: Arcade
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.childhood.arcade.tests
+        GENERATE_INFOPLIST_FILE: YES
+
+schemes:
+  Arcade:
+    build:
+      targets:
+        Arcade: all
+    run:
+      config: Debug
+    archive:
+      config: Release
+

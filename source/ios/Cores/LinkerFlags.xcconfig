@@ -1,0 +1,3 @@
+// 由 source/scripts/ios-cores.py 生成，请勿手改。
+OTHER_LDFLAGS = $(inherited)
+// 尚未放置核心静态库：Cores/*.a 为空，入口会按缺失处理。
